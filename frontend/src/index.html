@@ -48,7 +48,23 @@
   </section>
 
   <section class="card">
-    <h2>2. Documentos registrados en la sesión</h2>
+    <h2>2. Nota de voz o apunte rápido (US-02)</h2>
+    <div style="display:flex; flex-direction:column; gap:0.6rem;">
+      <textarea id="quick-text" rows="3" placeholder="Ej: Amanecí con fiebre de 38.5 y tomé paracetamol 500 mg" style="width:100%; padding:0.5rem; border-radius:6px; border:1px solid #d1d5db; font-family:inherit;"></textarea>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+        <button class="primary" onclick="sendQuickText()">Guardar apunte</button>
+        <button id="record-btn" onclick="toggleRecording()">Grabar nota de voz</button>
+        <label style="font-size:0.85rem; color:#4b5563;">
+          o subir audio:
+          <input id="audio-input" type="file" accept=".webm,.wav,.mp3,.ogg,.m4a" />
+        </label>
+      </div>
+    </div>
+    <div id="voice-feedback" class="alert" role="alert"></div>
+  </section>
+
+  <section class="card">
+    <h2>3. Documentos y notas registrados en la sesión</h2>
     <ul id="sources-list"><li>Sin documentos aún.</li></ul>
   </section>
 
@@ -144,8 +160,98 @@
       await fetch('/api/session', { method: 'DELETE' });
       document.getElementById('ocr-output').textContent = 'Sesión purgada.';
       feedback.className = 'alert';
+      document.getElementById('voice-feedback').className = 'alert';
       await refreshSources();
     }
+
+    let mediaRecorder = null;
+    let audioChunks = [];
+
+    function showVoiceFeedback(message, type) {
+      const el = document.getElementById('voice-feedback');
+      el.textContent = message;
+      el.className = `alert ${type}`;
+    }
+
+    async function sendQuickText() {
+      const input = document.getElementById('quick-text');
+      const text = input.value.trim();
+      if (!text) {
+        showVoiceFeedback('Escribe un apunte antes de guardar.', 'error');
+        return;
+      }
+      try {
+        const res = await fetch('/api/ingest/text', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showVoiceFeedback(data.detail || 'No se pudo guardar el apunte.', 'error');
+          return;
+        }
+        input.value = '';
+        showVoiceFeedback(`Apunte guardado con source_id: ${data.source_id}`, 'success');
+        document.getElementById('ocr-output').textContent = data.raw_text;
+        await refreshSources();
+      } catch (_) {
+        showVoiceFeedback('Error de conexión con el backend local.', 'error');
+      }
+    }
+
+    async function uploadAudioBlob(blob, filename) {
+      const formData = new FormData();
+      formData.append('file', blob, filename);
+      showVoiceFeedback('Transcribiendo nota de voz localmente...', 'success');
+      try {
+        const res = await fetch('/api/ingest/voice', { method: 'POST', body: formData });
+        const data = await res.json();
+        if (!res.ok) {
+          showVoiceFeedback(data.detail || 'Error al procesar el audio.', 'error');
+          return;
+        }
+        showVoiceFeedback(`Nota de voz guardada (${data.source_id} · ${data.ocr_mode})`, 'success');
+        document.getElementById('ocr-output').textContent = data.raw_text;
+        await refreshSources();
+      } catch (_) {
+        showVoiceFeedback('Error de conexión con el backend local.', 'error');
+      }
+    }
+
+    async function toggleRecording() {
+      const btn = document.getElementById('record-btn');
+      if (mediaRecorder && mediaRecorder.state === 'recording') {
+        mediaRecorder.stop();
+        btn.textContent = 'Grabar nota de voz';
+        return;
+      }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        showVoiceFeedback('Tu navegador no permite grabar audio aquí; puedes subir un archivo de audio.', 'error');
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        audioChunks = [];
+        mediaRecorder = new MediaRecorder(stream);
+        mediaRecorder.ondataavailable = (e) => { if (e.data.size > 0) audioChunks.push(e.data); };
+        mediaRecorder.onstop = async () => {
+          stream.getTracks().forEach(t => t.stop());
+          const blob = new Blob(audioChunks, { type: 'audio/webm' });
+          await uploadAudioBlob(blob, 'nota_voz.webm');
+        };
+        mediaRecorder.start();
+        btn.textContent = 'Detener y enviar';
+        showVoiceFeedback('Grabando nota de voz...', 'success');
+      } catch (_) {
+        showVoiceFeedback('No se pudo acceder al micrófono.', 'error');
+      }
+    }
+
+    document.getElementById('audio-input').addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (file) await uploadAudioBlob(file, file.name);
+    });
 
     checkHealth();
     refreshSources();

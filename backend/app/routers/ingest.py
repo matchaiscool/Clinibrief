@@ -1,11 +1,16 @@
 """Endpoints de ingesta multimodal (US-01)."""
 
 from fastapi import APIRouter, File, HTTPException, UploadFile
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from app.config import get_settings
 from app.schemas import IngestResponse
-from app.services.ingest import IngestValidationError, process_document_upload
+from app.services.ingest import (
+    IngestValidationError,
+    process_document_upload,
+    process_quick_text,
+    process_voice_upload,
+)
 from app.storage import get_source_record, list_source_records
 
 router = APIRouter(prefix="/api/ingest", tags=["ingest"])
@@ -29,6 +34,12 @@ class SourceListItem(BaseModel):
     created_at: str
 
 
+class QuickTextRequest(BaseModel):
+    """Entrada de apunte rapido en texto libre (US-02)."""
+
+    text: str = Field(..., min_length=1, max_length=5000)
+
+
 @router.post("/document", response_model=IngestDocumentResponse)
 async def upload_document(file: UploadFile = File(...)) -> IngestDocumentResponse:
     """Recibe JPG, PNG o PDF, asigna source_id y ejecuta OCR/extraccion local."""
@@ -40,6 +51,35 @@ async def upload_document(file: UploadFile = File(...)) -> IngestDocumentRespons
             content=content,
             settings=settings,
         )
+    except IngestValidationError as exc:
+        raise HTTPException(status_code=exc.status_code, detail=exc.message) from exc
+
+    return IngestDocumentResponse(**result)
+
+
+@router.post("/voice", response_model=IngestDocumentResponse)
+async def upload_voice_note(file: UploadFile = File(...)) -> IngestDocumentResponse:
+    """Recibe nota de voz, asigna source_id y transcribe localmente (US-02)."""
+    settings = get_settings()
+    content = await file.read()
+    try:
+        result = process_voice_upload(
+            filename=file.filename,
+            content=content,
+            settings=settings,
+        )
+    except IngestValidationError as exc:
+        raise HTTPException(status_code=exc.status_code, detail=exc.message) from exc
+
+    return IngestDocumentResponse(**result)
+
+
+@router.post("/text", response_model=IngestDocumentResponse)
+def submit_quick_text(payload: QuickTextRequest) -> IngestDocumentResponse:
+    """Guarda apunte de texto libre literal vinculado a un source_id (US-02)."""
+    settings = get_settings()
+    try:
+        result = process_quick_text(text=payload.text, settings=settings)
     except IngestValidationError as exc:
         raise HTTPException(status_code=exc.status_code, detail=exc.message) from exc
 
