@@ -7,7 +7,7 @@ A patient-centered, multimodal clinical vault powered by **Gemma** that transfor
 * **Risk in Rapid Consultations:** Doctors lack a consolidated, trustworthy view of active treatments and cannot quickly verify where each piece of patient-reported data came from.
 
 ## The solution
-***MedVault PE** empowers the patient to carry their own standardized medical summary:
+***ClinicBrief** empowers the patient to carry their own standardized medical summary:
 * **Two-Pass Gemma Core:**
   * **Pass 1 (Structured Extraction):** Normalizes medical abbreviations and extracts key entities (medications, dosage, frequency, allergies, lab values, dates, symptoms) into a strict JSON schema alongside a `source_id`, `evidence_quote`, and legibility/certainty level.
   * **Pass 2 (Clinical Consolidation):** Unifies allergies, separates active vs. previous medications, builds a clean chronological timeline, flags factual alerts (e.g., potential duplicate medications), and generates a **1-page executive summary**.
