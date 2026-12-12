@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-12T13:00:00-05:00",
+  "allergies": [
+    {
+      "entity_type": "allergy",
+      "value": "Penicilina (rash cutaneo)",
+      "source_id": "src-sintetico-001",
+      "evidence_quote": "Alergia reportada: Penicilina (rash en 2021)",
+      "certainty": "HIGH"
+    }
+  ],
+  "active_medications": [
+    {
+      "entity_type": "medication",
+      "value": "Panadol 500 mg cada 8 horas",
+      "source_id": "src-sintetico-001",
+      "evidence_quote": "Tomar Panadol 500 mg c/8h por 3 dias",
+      "certainty": "HIGH",
+      "dci_name": "Paracetamol",
+      "dci_verified": true,
+      "medication_status": "active"
+    },
+    {
+      "entity_type": "medication",
+      "value": "Kitadol 500 mg condicional a fiebre",
+      "source_id": "src-sintetico-002",
+      "evidence_quote": "Kitadol 500 mg si T > 38C",
+      "certainty": "HIGH",
+      "dci_name": "Paracetamol",
+      "dci_verified": true,
+      "medication_status": "active"
+    },
+    {
+      "entity_type": "medication",
+      "value": "Medicamento manuscrito poco claro 20 mg",
+      "source_id": "src-sintetico-003",
+      "evidence_quote": "[trazo manuscrito ambiguo] 20 mg en ayunas",
+      "certainty": "LOW_ILLEGIBLE",
+      "dci_name": "No verificado en catálogo",
+      "dci_verified": false,
+      "medication_status": "active"
+    }
+  ],
+  "previous_medications": [],
+  "timeline": [
+    {
+      "entity_type": "symptom",
+      "value": "Fiebre de 38.5 C",
+      "source_id": "src-sintetico-002",
+      "evidence_quote": "Amaneci con fiebre de 38.5 y tome paracetamol",
+      "certainty": "HIGH",
+      "event_date": "2026-12-12"
+    }
+  ],
+  "lab_results": [
+    {
+      "entity_type": "lab_value",
+      "value": "Hemoglobina: 12.8 g/dL",
+      "source_id": "src-sintetico-004",
+      "evidence_quote": "Hemoglobina .......... 12.8 g/dL (Ref: 12.0 - 16.0)",
+      "certainty": "HIGH",
+      "event_date": "2026-12-10"
+    }
+  ],
+  "alerts": [
+    {
+      "dci_name": "Paracetamol",
+      "message": "Posible duplicidad de principio activo: Paracetamol en 2 registros activos",
+      "source_ids": ["src-sintetico-001", "src-sintetico-002"]
+    }
+  ]
+}

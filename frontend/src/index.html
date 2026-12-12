@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClinicBrief · Prototipo Local</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+    header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem; }
+    .badge { padding: 0.25rem 0.6rem; border-radius: 999px; font-size: 0.85rem; background: #ecfdf5; color: #065f46; }
+    .card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+    button { padding: 0.5rem 0.9rem; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; }
+    button.danger { border-color: #ef4444; color: #b91c1c; }
+    pre { background: #f9fafb; padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1 style="margin:0;">ClinicBrief</h1>
+      <small>Entorno local privacy-first (Fase 0)</small>
+    </div>
+    <span id="privacy-badge" class="badge">Modo 100% Local</span>
+  </header>
+
+  <section class="card">
+    <h2>Estado del entorno</h2>
+    <p id="health-status">Consultando backend...</p>
+    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+      <button onclick="loadSample()">Cargar contrato sintético</button>
+      <button class="danger" onclick="purgeSession()">Purgar sesión local</button>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Salida de prueba</h2>
+    <pre id="output">Presiona "Cargar contrato sintético" para verificar /api/contracts/sample.</pre>
+  </section>
+
+  <script>
+    async function checkHealth() {
+      try {
+        const res = await fetch('/health');
+        const data = await res.json();
+        document.getElementById('health-status').textContent =
+          `Backend: ${data.status} | Privacidad: ${data.privacy_mode} | LLM (${data.ollama_model}): ${data.llm_status}`;
+      } catch (err) {
+        document.getElementById('health-status').textContent = 'No se pudo conectar con /health';
+      }
+    }
+
+    async function loadSample() {
+      const res = await fetch('/api/contracts/sample');
+      const data = await res.json();
+      document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+    }
+
+    async function purgeSession() {
+      const res = await fetch('/api/session', { method: 'DELETE' });
+      const data = await res.json();
+      document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+    }
+
+    checkHealth();
+  </script>
+</body>
+</html>

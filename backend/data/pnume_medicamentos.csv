@@ -1,0 +1,888 @@
+principio_activo,concentracion,forma_farmaceutica,grupo,subgrupo
+Halotano,99.99%,LIQ INH,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Isoflurano,99.9-100%,LIQ INH,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Ketamina (como clorhidrato),50mg/mL,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Óxido nitroso,99-100%,GAS,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Oxígeno medicinal,93-100%,GAS,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Propofol,1%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Sevoflurano,99.97-100%,LIQ INH,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Tiopental sódico,1g,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.1 Anestésicos generales y oxígeno
+Bupivacaína clorhidrato + preservante,0.5%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Bupivacaína clorhidrato sin preservante,0.5%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Bupivacaína clorhidrato + glucosa,0.5% + 7.5-8.0%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato + epinefrina,2% + 1:80 000,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato sin epinefrina,2%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato,2–4%,GEL TOP/JAL TOP,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato sin preservante sin epinefrina,2%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato + preservante sin epinefrina,2%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato + preservante + epinefrina,2% + 1:200 000,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato sin preservante + epinefrina,2% + 1:200 000,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína clorhidrato sin preservante + glucosa,5% + 7.5%,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Lidocaína,10%,AER TOP,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.2 Anestésicos locales
+Etilefrina,10mg/mL,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Atropina sulfato,1mg/mL,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Diazepam,5mg/mL,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Diazepam,5mg,TAB,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Diazepam,10mg,TAB,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Fentanilo (como citrato),50mcg/mL (0.05mg/mL),INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Midazolam (como clorhidrato),1mg/mL,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Midazolam (como clorhidrato),5mg/mL,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Morfina clorhidrato,10mg/mL,INY,"1 Anestésicos, medicación preoperatoria y gases medicinales",1.3 Medicación preoperatoria y sedación para procedimientos breves
+Ácido acetilsalicílico,500mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Diclofenaco sódico,25mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Ibuprofeno,100mg/5mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Ibuprofeno,200mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Ibuprofeno,400mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Metamizol sódico,500mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Naproxeno (como base o sal sódica),250mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Naproxeno (como base o sal sódica),500mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Paracetamol,100mg/mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Paracetamol,120mg/5mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Paracetamol,100-300mg,SUP,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Paracetamol,500mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.1 Analgésicos no opiáceos y antiinflamatorios no esteroideos (AINEs)
+Buprenorfina,35mcg/h,PARCHE TRANS,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Codeína fosfato,10-15mg/5mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Codeína fosfato,30mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Codeína fosfato,30mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Codeína fosfato,60mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Metadona (como clorhidrato),10mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Morfina clorhidrato,10mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Morfina clorhidrato,20mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Morfina sulfato,10mg/5mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Morfina sulfato,10mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Morfina sulfato,30mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Morfina sulfato,30mg,TAB LIB MODIF,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Oxicodona clorhidrato,5mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Oxicodona clorhidrato,10mg,TAB LIB MODIF,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Oxicodona clorhridrato,20mg,TAB LIB MODIF,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Petidina clorhidrato,50mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Tramadol clorhidrato,100mg/mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Tramadol clorhidrato,50mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Tramadol clorhidrato,50mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.2 Analgésicos opiáceos
+Amitriptilina clorhidrato,25mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Dexametasona fosfato (como sal sódica),4mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Dexametasona (como base o dexametasona fosfato sódico),2mg/5mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Dexametasona,4mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Diazepam,5mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Diazepam,5mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Diazepam,10mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Escopolamina butilbromuro,20mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Fluoxetina (como clorhidrato),20mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Haloperidol,5mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Haloperidol,2mg/mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Haloperidol,5mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Lactulosa,3.1-3.7g/5mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Loperamida,2mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Metoclopramida clorhidrato,5mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Metoclopramida clorhidrato,5mg/5mL,LIQ ORAL,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Metoclopramida clorhidrato,10mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Midazolam (como clorhidrato),1mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Midazolam (como clorhidrato),5mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Ondansetron (como clorhidrato),2mg/mL,INY,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Ondansetron (como clorhidrato),8mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Rifaximina,550mg,TAB,2. Medicamentos para el dolor y cuidados paliativos,2.3 Medicamentos para otros síntomas en cuidados paliativos
+Clorfenamina maleato,1mg/mL,LIQ ORAL,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Clorfenamina maleato,10mg/mL,INY,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Clorfenamina maleato,2mg/5mL,LIQ ORAL,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Clorfenamina maleato,4mg,TAB,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Dexametasona fosfato (como sal sódica),4mg/mL,INY,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Epinefrina (como clorhidrato o tartrato ácido),1mg/mL,INY,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Hidrocortisona (como succinato sódico),100mg,INY,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Loratadina,10mg,TAB,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Loratadina,5mg/5mL,LIQ ORAL,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Metilprednisolona (como succinato sódico),500mg,INY,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Prednisona,50mg,TAB,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Prednisona,20mg,TAB,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Prednisona,5mg,TAB,3. Antialérgicos y medicamentos utilizados en anafilaxia,
+Carbón activado,,PLV,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.1 Inespecíficos
+Ipecacuana,0.14% (7mg/5mL) alcaloides totales,LIQ ORAL,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.1 Inespecíficos
+Acetilcisteína,200mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Acetilcisteína,100mg/5mL,LIQ ORAL,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Amilo nitrito,,LIQ INH,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Atropina sulfato,1mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Atropina sulfato,500mcg/mL (0.5mg/mL),INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Azul de Prusia,500mg,TAB,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Calcio gluconato,10% (equiv 8.4mg/mL Ca),INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Calcioedetato sódico,200mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Dantroleno sódico,20mg,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Deferoxamina mesilato,500mg,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Dimercaprol,50mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Flumazenil,100mcg/mL (0.1mg/mL),INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Hidroxocobalamina,1mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Metiltioninio cloruro,10mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Naloxona clorhidrato,400mcg/mL (0.4mg/mL),INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Pralidoxima clorhidrato,1g,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Penicilamina,250mg,TAB,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Sodio nitrito,30mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Sodio tiosulfato,250mg/mL,INY,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Succímero,100mg,TAB,4. Antídotos y otras sustancias utilizadas en intoxicaciones,4.2 Específicos
+Carbamazepina,100mg/5mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Carbamazepina,100mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Carbamazepina,200mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Clonazepam,500mcg (0.5mg),TAB,5. Anticonvulsivantes/antiepilépticos,
+Clonazepam,2mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Clonazepam,2.5mg/mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Diazepam,5mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Levetiracetam,500mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Levetiracetam,1000mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Levetiracetam,100mg/mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Lorazepam,2mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Lorazepam,4mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Etosuximida,250mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Etosuximida,250mg/5mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Fenitoína sódica,100mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Fenitoína,125mg/5mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Fenitoína sódica,50mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Fenitoína sódica,50mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Fenobarbital,100mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Fenobarbital (como base o sal sódica),100mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Fenobarbital,15mg/5mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Gabapentina,300mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Lamotrigina,50mg,TAB,5. Anticonvulsivantes/antiepilépticos,
+Magnesio sulfato,200mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Magnesio sulfato,500mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Valproato sódico,250mg/5mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Valproato sódico,200mg/mL,LIQ ORAL,5. Anticonvulsivantes/antiepilépticos,
+Valproato sódico,500mg,TAB LIB MODIF,5. Anticonvulsivantes/antiepilépticos,
+Ácido valproico (como valproato sódico),100mg/mL,INY,5. Anticonvulsivantes/antiepilépticos,
+Albendazol,100mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Albendazol,200mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Albendazol,400mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Ivermectina,3mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Ivermectina,6mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Ivermectina,6mg/mL,LIQ ORAL,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Mebendazol,100mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Mebendazol,100mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Mebendazol,500mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Prazicuantel,150mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Prazicuantel,600mg,TAB,6. Antiinfecciosos,6.1.1. Antihelmínticos intestinales
+Prazicuantel,600mg,TAB,6. Antiinfecciosos,6.1.2 Medicamentos contra los trematodos
+Triclabendazol,250mg,TAB,6. Antiinfecciosos,6.1.2 Medicamentos contra los trematodos
+Amoxicilina,125mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Amoxicilina,250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Amoxicilina,500mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Amoxicilina,250mg,TAB,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Amoxicilina,500mg,TAB,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Amoxicilina + ácido clavulánico (como sal potásica),125mg + 31.25mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Amoxicilina + ácido clavulánico (como sal potásica),250mg + 62.5mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Amoxicilina + ácido clavulánico (como sal potásica),500mg + 125mg,TAB,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Ampicilina (como sal sódica),500mg,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Ampicilina (como sal sódica),1g,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Bencilpenicilina sódica,equiv 1 000 000UI Bencilpenicilina,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Bencilpenicilina procaínica,equiv 1 000 000UI Bencilpenicilina,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Bencilpenicilina benzatina,equiv 1 200 000UI Bencilpenicilina,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Bencilpenicilina benzatina,equiv 2 400 000UI Bencilpenicilina,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Dicloxacilina (como sal sódica),250mg,TAB,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Dicloxacilina (como sal sódica),250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Dicloxacilina (como sal sódica),500mg,TAB,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Fenoximetilpenicilina (como sal potásica),1 000 000UI,TAB,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Fenoximetilpenicilina (como sal potásica),300 000UI/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Oxacilina,1g,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Oxacilina,500mg,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Ampicilina (como sal sódica) + sulbactam (como sal sódica),1g + 500mg,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Piperacilina (como sal sódica) + tazobactam (como sal sódica),4g + 500mg,INY,6. Antiinfecciosos,6.2.1.1 Penicilinas
+Cefalexina,500mg,TAB,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Cefalexina,250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Cefazolina (como sal sódica),1g,INY,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Cefuroxima (como axetil),250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Cefuroxima (como axetil),500mg,TAB,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Cefotaxima (como sal sódica),500mg,INY,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Ceftazidima,1g,INY,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Ceftriaxona (como sal sódica),1g,INY,6. Antiinfecciosos,6.2.1.2 Cefalosporinas
+Imipenem + cilastatina (como sal sódica),500mg + 500mg,INY,6. Antiinfecciosos,6.2.1.3 Carbapenems
+Meropenem,500mg,INY,6. Antiinfecciosos,6.2.1.3 Carbapenems
+Azitromicina,200mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Azitromicina,500mg,TAB,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Claritromicina,250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Claritromicina,500mg,TAB,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Clindamicina (como palmitato),75mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Clindamicina (como clorhidrato),300mg,TAB,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Clindamicina (como fosfato),150mg/mL,INY,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Eritromicina (como estearato o etilsuccinato),200-250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Eritromicina (como estearato o etilsuccinato),500mg,TAB,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Eritromicina (como estearato o etilsuccinato),125mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.1 Macrólidos y lincosamidas
+Amikacina (como sulfato),250mg/mL,INY,6. Antiinfecciosos,6.2.2.2 Aminoglucósidos
+Amikacina (como sulfato),50mg/mL,INY,6. Antiinfecciosos,6.2.2.2 Aminoglucósidos
+Gentamicina (como sulfato),10mg/mL,INY,6. Antiinfecciosos,6.2.2.2 Aminoglucósidos
+Gentamicina (como sulfato),40mg/mL,INY,6. Antiinfecciosos,6.2.2.2 Aminoglucósidos
+Gentamicina (como sulfato),80mg/mL,INY,6. Antiinfecciosos,6.2.2.2 Aminoglucósidos
+Sulfametoxazol + trimetoprima,200mg + 40mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.3 Sulfonamidas con diaminopirimidinas
+Sulfametoxazol + trimetoprima,400mg + 80mg,TAB,6. Antiinfecciosos,6.2.2.3 Sulfonamidas con diaminopirimidinas
+Sulfametoxazol + trimetoprima,800mg + 160mg,TAB,6. Antiinfecciosos,6.2.2.3 Sulfonamidas con diaminopirimidinas
+Sulfametoxazol + trimetoprima,80mg + 16mg/mL,INY,6. Antiinfecciosos,6.2.2.3 Sulfonamidas con diaminopirimidinas
+Ciprofloxacino,250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.4 Quinolonas
+Ciprofloxacino (como lactato),2mg/mL,INY,6. Antiinfecciosos,6.2.2.4 Quinolonas
+Ciprofloxacino (como clorhidrato),500mg,TAB,6. Antiinfecciosos,6.2.2.4 Quinolonas
+Doxiciclina (como clorhidrato o hiclato),100mg,TAB,6. Antiinfecciosos,6.2.2.5 Tetraciclinas
+Cloranfenicol,250mg,TAB,6. Antiinfecciosos,6.2.2.6 Anfenicoles
+Cloranfenicol,500mg,TAB,6. Antiinfecciosos,6.2.2.6 Anfenicoles
+Cloranfenicol (como palmitato),250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.6 Anfenicoles
+Cloranfenicol (como succinato sódico),1g,INY,6. Antiinfecciosos,6.2.2.6 Anfenicoles
+Colistina (como colistimetato sódico),100mg-150mg,INY,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Fosfomicina (como trometamol),3g,LIQ ORAL,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Furazolidona,100mg,TAB,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Furazolidona,50mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Metronidazol (como benzoato),250mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Metronidazol,5mg/mL,INY,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Metronidazol,500mg,TAB,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Nitrofurantoina,100mg,TAB,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Nitrofurantoina,25mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Vancomicina (como clorhidrato),500mg,INY,6. Antiinfecciosos,6.2.2.7 Miscelánea
+Clofazimina,100mg,TAB,6. Antiinfecciosos,6.2.3 Antileprosos
+Clofazimina,50mg,TAB,6. Antiinfecciosos,6.2.3 Antileprosos
+Dapsona,100mg,TAB,6. Antiinfecciosos,6.2.3 Antileprosos
+Dapsona,50mg,TAB,6. Antiinfecciosos,6.2.3 Antileprosos
+Rifampicina,150mg,TAB,6. Antiinfecciosos,6.2.3 Antileprosos
+Rifampicina,300mg,TAB,6. Antiinfecciosos,6.2.3 Antileprosos
+Ácido p-aminosalicílico,4g,GRAN LIB PRO,6. Antiinfecciosos,6.2.4 Antituberculosis
+Capreomicina (como sulfato),1g,INY,6. Antiinfecciosos,6.2.4 Antituberculosis
+Cicloserina,250mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Ciprofloxacino (como clorhidrato),500mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Estreptomicina (como sulfato),1g,INY,6. Antiinfecciosos,6.2.4 Antituberculosis
+Estreptomicina (como sulfato),5g,INY,6. Antiinfecciosos,6.2.4 Antituberculosis
+Etambutol,25mg/mL,LIQ ORAL,6. Antiinfecciosos,6.2.4 Antituberculosis
+Etambutol clorhidrato,400mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Etambutol + isoniazida + pirazinamida + rifampicina,275mg + 75mg + 400mg + 150mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Etionamida,250mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Isoniazida,50mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.4 Antituberculosis
+Isoniazida,100mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Isoniazida + rifampicina,75mg + 150mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Isoniazida + rifampicina,150mg + 150mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Kanamicina (como sulfato),1g,INY,6. Antiinfecciosos,6.2.4 Antituberculosis
+Pirazinamida,500mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Pirazinamida,30mg/mL,LIQ ORAL,6. Antiinfecciosos,6.2.4 Antituberculosis
+Rifampicina,100mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.2.4 Antituberculosis
+Rifampicina,150mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Rifampicina,300mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Rifabutina,150mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Moxifloxacino (como clorhidrato),400mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Levofloxacino,250mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Levofloxacino,500mg,TAB,6. Antiinfecciosos,6.2.4 Antituberculosis
+Amfotericina B (como deoxicolato sódico),50mg,INY,6. Antiinfecciosos,6.3 Antifúngicos
+Clotrimazol,500mg,OVU/TAB VAG,6. Antiinfecciosos,6.3 Antifúngicos
+Fluconazol,2mg/mL,INY,6. Antiinfecciosos,6.3 Antifúngicos
+Fluconazol,50mg,TAB,6. Antiinfecciosos,6.3 Antifúngicos
+Fluconazol,150mg,TAB,6. Antiinfecciosos,6.3 Antifúngicos
+Flucitosina,500mg,TAB,6. Antiinfecciosos,6.3 Antifúngicos
+Griseofulvina,250mg,TAB,6. Antiinfecciosos,6.3 Antifúngicos
+Itraconazol,100mg,TAB,6. Antiinfecciosos,6.3 Antifúngicos
+Nistatina,100 000UI/mL,LIQ ORAL,6. Antiinfecciosos,6.3 Antifúngicos
+Nistatina,500 000UI,TAB,6. Antiinfecciosos,6.3 Antifúngicos
+Aciclovir,200mg,TAB,6. Antiinfecciosos,6.4.1 Antiherpéticos
+Aciclovir (como sal sódica),250mg,INY,6. Antiinfecciosos,6.4.1 Antiherpéticos
+Aciclovir (como sal sódica),200mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.4.1 Antiherpéticos
+Aciclovir,400mg,TAB,6. Antiinfecciosos,6.4.1 Antiherpéticos
+Abacavir (como sulfato),300mg,TAB,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Lamivudina,150mg,TAB,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Lamivudina,50mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Tenofovir disoproxilo fumarato,300mg (equiv 245mg tenofovir disoproxilo),TAB,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Zidovudina,100mg,TAB,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Zidovudina,300mg,TAB,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Zidovudina,50mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Zidovudina,10mg/mL,INY,6. Antiinfecciosos,6.4.2.1 Inhibidores nucleosídicos de la transcriptasa inversa
+Efavirenz,200mg,TAB,6. Antiinfecciosos,6.4.2.2 Inhibidores no nucleosídicos de la transcriptasa inversa
+Efavirenz,600mg,TAB,6. Antiinfecciosos,6.4.2.2 Inhibidores no nucleosídicos de la transcriptasa inversa
+Etravirina,100mg,TAB,6. Antiinfecciosos,6.4.2.2 Inhibidores no nucleosídicos de la transcriptasa inversa
+Etravirina,200mg,TAB,6. Antiinfecciosos,6.4.2.2 Inhibidores no nucleosídicos de la transcriptasa inversa
+Nevirapina,200mg,TAB,6. Antiinfecciosos,6.4.2.2 Inhibidores no nucleosídicos de la transcriptasa inversa
+Nevirapina,50mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.4.2.2 Inhibidores no nucleosídicos de la transcriptasa inversa
+Atazanavir (como sulfato),300mg,TAB,6. Antiinfecciosos,6.4.2.3 Inhibidores de la proteasa
+Darunavir (como etanolato),300mg,TAB,6. Antiinfecciosos,6.4.2.3 Inhibidores de la proteasa
+Darunavir (como etanolato),600mg,TAB,6. Antiinfecciosos,6.4.2.3 Inhibidores de la proteasa
+Lopinavir + ritonavir,200mg + 50mg,TAB,6. Antiinfecciosos,6.4.2.3 Inhibidores de la proteasa
+Lopinavir + ritonavir,400mg + 100mg/5mL,LIQ ORAL,6. Antiinfecciosos,6.4.2.3 Inhibidores de la proteasa
+Nelfinavir (como mesilato),50mg/g,LIQ ORAL,6. Antiinfecciosos,6.4.2.3 Inhibidores de la proteasa
+Ritonavir,100mg,TAB,6. Antiinfecciosos,6.4.2.3 Inhibidores de la proteasa
+Raltegravir,400mg,TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Efavirenz + lamivudina + tenofovir disoproxilo fumarato,400mg + 300mg + 300mg (equiv 245mg tenofovir disaproxilo),TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Efavirenz + emtricitabina + tenofovir disoproxilo fumarato,600mg + 200mg + 300mg (equiv 245mg tenofovir disoproxilo),TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Emtricitabina + tenofovir disoproxilo fumarato,200mg + 300mg (equiv 245mg tenofovir disoproxilo),TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Lamivudina + zidovudina + nevirapina,150mg + 300mg + 200mg,TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Lamivudina + zidovudina,150mg + 300mg,TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Lamivudina + tenofovir disoproxilo fumarato + dolutegravir,300mg + 300mg + 50mg,TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Atazanavir (como sulfato) + ritonavir,300mg + 100mg,TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Lamivudina + abacavir (como sulfato),300mg + 600mg,TAB,6. Antiinfecciosos,6.4.2.4 Inhibidores de la integrasa
+Entecavir,0.5mg,TAB,6. Antiinfecciosos,6.4.3 Otros antivirales
+Ganciclovir (como sal sódica),500mg,INY,6. Antiinfecciosos,6.4.3 Otros antivirales
+Valganciclovir,450mg,TAB,6. Antiinfecciosos,6.4.3 Otros antivirales
+Ribavirina,200mg,TAB,6. Antiinfecciosos,6.4.3 Otros antivirales
+Peginterferón alfa-2a,180mcg,INY,6. Antiinfecciosos,6.4.3 Otros antivirales
+Interferón alfa-2b,3 000 000 - 10 000 000UI,INY,6. Antiinfecciosos,6.4.3 Otros antivirales
+Sofosbuvir + velpatasvir,400mg + 100mg,TAB,6. Antiinfecciosos,6.4.3 Otros antivirales
+Diloxanida furoato,500mg,TAB,6. Antiinfecciosos,"6.5.1 Amebicidas, giardicidas y tricomonicidas"
+Metronidazol (como benzoato),250mg/5mL,LIQ ORAL,6. Antiinfecciosos,"6.5.1 Amebicidas, giardicidas y tricomonicidas"
+Metronidazol,500mg,TAB,6. Antiinfecciosos,"6.5.1 Amebicidas, giardicidas y tricomonicidas"
+Amfotericina B (como deoxicolato sódico),50mg,INY,6. Antiinfecciosos,6.5.2 Antileishmaniásicos
+Antimoniato meglumina,equiv 80-85mg antimonio pentavalente/mL,INY,6. Antiinfecciosos,6.5.2 Antileishmaniásicos
+Estibogluconato sódico,equiv 100mg antimonio pentavalente/mL,INY,6. Antiinfecciosos,6.5.2 Antileishmaniásicos
+Miltefosina,10mg,TAB,6. Antiinfecciosos,6.5.2 Antileishmaniásicos
+Miltefosina,50mg,TAB,6. Antiinfecciosos,6.5.2 Antileishmaniásicos
+Pentamidina isetionato,200mg,INY,6. Antiinfecciosos,6.5.2 Antileishmaniásicos
+Artemetero,80mg/mL,INY,6. Antiinfecciosos,6.5.3 Antimaláricos
+Artesunato,60mg,INY,6. Antiinfecciosos,6.5.3 Antimaláricos
+Artesunato,250mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Artesunato,50mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Artesunato,100mg,SUP,6. Antiinfecciosos,6.5.3 Antimaláricos
+Artesunato + mefloquina (como clorhidrato),25mg + 50mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Artesunato + mefloquina (como clorhidrato),100mg + 200mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Cloroquina (como fosfato),150mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Doxiciclina (como clorhidrato o hiclato),100mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Mefloquina (como clorhidrato),250mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Primaquina (como fosfato),15mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Primaquina (como fosfato),5mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Primaquina (como fosfato),7.5mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Quinina sulfato,300mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Quinina diclorhidrato,300mg/mL,INY,6. Antiinfecciosos,6.5.3 Antimaláricos
+Sulfadoxina + pirimetamina,500mg + 25mg,TAB,6. Antiinfecciosos,6.5.3 Antimaláricos
+Pirimetamina,25mg,TAB,6. Antiinfecciosos,6.5.4 Antineumocistósicos y antitoxoplasmósicos
+Sulfametoxazol + trimetoprima,800mg + 160mg,TAB,6. Antiinfecciosos,6.5.4 Antineumocistósicos y antitoxoplasmósicos
+Sulfametoxazol + trimetoprima,80mg + 16mg/mL,INY,6. Antiinfecciosos,6.5.4 Antineumocistósicos y antitoxoplasmósicos
+Benznidazol,100mg,TAB,6. Antiinfecciosos,6.5.5.1 Tripanosomiasis americana
+Nifurtimox,120mg,TAB,6. Antiinfecciosos,6.5.5.1 Tripanosomiasis americana
+Ácido acetilsalicílico,500mg,TAB,7. Antimigrañosos,7.1 Para el tratamiento del ataque agudo
+Ibuprofeno,200mg,TAB,7. Antimigrañosos,7.1 Para el tratamiento del ataque agudo
+Ibuprofeno,400mg,TAB,7. Antimigrañosos,7.1 Para el tratamiento del ataque agudo
+Paracetamol,500mg,TAB,7. Antimigrañosos,7.1 Para el tratamiento del ataque agudo
+Paracetamol,120mg/5mL,LIQ ORAL,7. Antimigrañosos,7.1 Para el tratamiento del ataque agudo
+Amitriptilina clorhidrato,25mg,TAB,7. Antimigrañosos,7.2 Para profilaxis
+Propranolol clorhidrato,40mg,TAB,7. Antimigrañosos,7.2 Para profilaxis
+Propranolol clorhidrato,10mg,TAB,7. Antimigrañosos,7.2 Para profilaxis
+Azatioprina,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Ciclosporina,100mg/mL,LIQ ORAL,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Ciclosporina,25mg,TAB,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Ciclosporina,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Ciclosporina,50mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Micofenolato mofetilo,250mg,TAB,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Micofenolato mofetilo,500mg,TAB,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Tacrolimus,1mg,TAB,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Tacrolimus,5mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Tacrolimus,5mg,TAB,8. Antineoplásicos e inmunosupresores,8.1 Inmunosupresores
+Asparaginasa,10 000UI,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Azacitidina,100mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Bleomicina (como sulfato),15mg (15UI),INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Bortezomib,3.5mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Busulfano,2mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Busulfano,6mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Capecitabina,500mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Carboplatino,150mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Carboplatino,450mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Carmustina,100mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Cetuximab,5mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Ciclofosfamida,1g,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Ciclofosfamida,200mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Ciclofosfamida,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Cisplatino,10mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Cisplatino,50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Citarabina,500mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Citarabina sin preservantes,100mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Clorambucilo,2mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Dacarbazina,200mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Dactinomicina,500mcg (0.5mg),INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Dasatinib,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Dasatinib,70mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Daunorubicina (como clorhidrato),20mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Dexrazoxano (como clorhidrato),500mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Docetaxel,20mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Docetaxel,80mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Doxorubicina clorhidrato,10mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Doxorubicina clorhidrato,50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Epirubicina clorhidrato,10mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Epirubicina clorhidrato,50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Erlotinib (como clorhidrato),150mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Etopósido,20mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Etopósido,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Filgrastim,30 000 000UI,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Filgrastim,48 000 000UI,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Fludarabina fosfato,50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Fluorouracilo,50mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Fluorouracilo,50mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Folinato cálcico,equiv 15mg ácido folínico,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Folinato cálcico,equiv 50mg ácido folínico,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Gemcitabina (como clorhidrato),1g,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Gemcitabina (como clorhidrato),200mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Hidroxicarbamida,500mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Ifosfamida,1g,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Imatinib (como mesilato),100mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Imatinib (como mesilato),400mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Irinotecan clorhidrato,100mg/5mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Melfalan,2mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Melfalan (como clorhidrato),50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Mercaptopurina,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Mesna,100mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Metotrexato (como base o sal sódica),2.5mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Metotrexato (como sal sódica),500mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Metotrexato (como sal sódica) con preservante,50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Metotrexato (como sal sódica) sin preservante,50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Mitomicina,2mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Mitomicina,20mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Mitoxantrona (como diclorhidrato),20mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Oxaliplatino,100mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Oxaliplatino,50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Paclitaxel,100mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Paclitaxel,300mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Paclitaxel,30mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Procarbazina (como clorhidrato),50mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Rituximab,10mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Rituximab,10mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Sunitinib (como malato),25mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Talidomida,100mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Temozolomida,250mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Temozolomida,100mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Tioguanina,40mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Trastuzumab,21mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Trastuzumab,600mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Tretinoina,10mg,TAB,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Vinblastina sulfato,10mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Vincristina sulfato,1mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Vinorelbina (como tartrato o ditartrato),50mg,INY,8. Antineoplásicos e inmunosupresores,8.2 Citotóxicos y medicamentos adyuvantes
+Anastrozol,1mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Bicalutamida,150mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Bicalutamida,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Flutamida,250mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Ciproterona acetato,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Dexametasona fosfato (como sal sódica),4mg/mL,INY,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Dexametasona,4mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Dietilestilbestrol,1mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Leuprorelina acetato,7.5mg,INY,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Prednisona,20mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Prednisona,50mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Prednisona,5mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Tamoxifeno (como citrato),20mg,TAB,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Triptorelina (como acetato o pamoato),3.75mg,INY,8. Antineoplásicos e inmunosupresores,8.3 Hormonas y antihormonas
+Biperideno clorhidrato,2mg,TAB,9. Antiparkinsonianos,
+Biperideno lactato,5mg/mL,INY,9. Antiparkinsonianos,
+Levodopa + carbidopa,250mg + 25mg,TAB,9. Antiparkinsonianos,
+Pramipexol diclorhidrato,250mcg (0.25mg),TAB,9. Antiparkinsonianos,
+Pramipexol diclorhidrato,1mg,TAB,9. Antiparkinsonianos,
+Selegilina,5mg,TAB,9. Antiparkinsonianos,
+Ácido fólico,500mcg (0.5mg),TAB,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Epoetina alfa,2 000UI/mL,INY,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Epoetina alfa,4 000UI/mL,INY,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Hidroxocobalamina,1mg/mL,INY,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Hierro (como sacarato),20mg Fe/mL,INY,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Hierro (como sulfato),15mg Fe/5mL,LIQ ORAL,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Hierro (como sulfato),60mg Fe,TAB,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Hierro (como sulfato),25mg Fe/mL,LIQ ORAL,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Hierro (como sulfato) + ácido fólico,60mg Fe + 400mcg,TAB,10. Medicamentos que afectan a la sangre,10.1 Antianémicos
+Ácido tranexámico,1g,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Ácido tranexámico,250mg,TAB,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Dalteparina sódica,25 000UI/mL,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Dabigatran etexilato,110mg,TAB,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Enoxaparina sódica,100mg/mL,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Enoxaparina sódica,100mg/mL,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Enoxaparina sódica,100mg/mL,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Heparina sódica,5 000UI/mL,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Fitomenadiona,10mg/mL,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Protamina sulfato,10mg/mL,INY,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Warfarina sódica,1mg,TAB,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Warfarina sódica,5mg,TAB,10. Medicamentos que afectan a la sangre,10.2 Medicamentos que afectan a la coagulación
+Deferasirox,500mg,TAB DISP,10. Medicamentos que afectan a la sangre,10.3 Otros medicamentos para hemoglobinopatias
+Deferasirox,250mg,TAB DISP,10. Medicamentos que afectan a la sangre,10.3 Otros medicamentos para hemoglobinopatias
+Concentrado de factor VIII,,INY,11. Productos sanguíneos y sucedáneos del plasma,11.1 Factores de coagulación sanguíneo
+"Concentrado de complejo factor IX (factor II, VII, IX, X)",,INY,11. Productos sanguíneos y sucedáneos del plasma,11.1 Factores de coagulación sanguíneo
+Gelatina,3.5% - 4%,INY,11. Productos sanguíneos y sucedáneos del plasma,11.2 Sucedáneos del plasma
+Atenolol,100mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Atenolol,50mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Bisoprolol fumarato,5mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Diltiazem clorhidrato,60mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Isosorbida dinitrato,10mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Isosorbida dinitrato,5mg,TAB SL,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Isosorbida mononitrato,20mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Isosorbida mononitrato,40mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Gliceroltrinitrato,5mg/mL,INY,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Verapamilo clorhidrato,80mg,TAB,12. Medicamentos cardiovasculares,12.1 Antianginosos
+Adenosina,3mg/mL,INY,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Amiodarona clorhidrato,200mg,TAB,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Amiodarona clorhidrato,50mg/mL,INY,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Atenolol,500mcg/mL (0.5mg/mL),INY,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Atenolol,100mg,TAB,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Atenolol,50mg,TAB,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Bisoprolol fumarato,5mg,TAB,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Digoxina,250mcg (0.25mg),TAB,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Verapamilo clorhidrato,2.5mg/mL,INY,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Verapamilo clorhidrato,80mg,TAB,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Lidocaína clorhidrato sin preservante sin epinefrina,2%,INY,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Propafenona clorhidrato,150mg,TAB,12. Medicamentos cardiovasculares,12.2 Antiarrítmicos
+Amlodipino (como besilato),10mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Amlodipino (como besilato),5mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Bisoprolol fumarato,5mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Nifedipino,30mg,TAB LIB MODIF,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Atenolol,100mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Atenolol,50mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Carvedilol,25mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Carvedilol,6.25mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Carvedilol,12.5mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Captopril,25mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Enalapril maleato,10mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Enalapril maleato,20mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Labetalol,5mg/mL,INY,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Hidroclorotiazida,25mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Metildopa,250mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Nitroprusiato sódico,50mg,INY,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Losartán potásico,50mg,TAB,12. Medicamentos cardiovasculares,12.3 Antihipertensivos
+Bisoprolol fumarato,5mg,TAB,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Digoxina,250mcg (0.25mg),TAB,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Digoxina,50mcg/mL (0.05mg/mL),LIQ ORAL,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Dobutamina (como clorhidrato),12.5mg/mL,INY,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Furosemida,10mg/mL,INY,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Furosemida,40mg,TAB,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Hidroclorotiazida,25mg,TAB,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Lanatósido C,200mcg/mL (0.2mg/mL),INY,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Dopamina clorhidrato,40mg/mL,INY,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Epinefrina (como clorhidrato o tartrato ácido),1mg/mL,INY,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Norepinefrina (como tartrato ácido),1mg/mL,INY,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Carvedilol,25mg,TAB,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Carvedilol,12.5mg,TAB,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Carvedilol,6.25mg,TAB,12. Medicamentos cardiovasculares,12.4 Medicamentos utilizados en insuficiencia cardiaca
+Ácido acetilsalicílico,80-100mg,TAB,12. Medicamentos cardiovasculares,12.5 Antitrombóticos
+Clopidogrel (como bisulfato),75mg,TAB,12. Medicamentos cardiovasculares,12.5 Antitrombóticos
+Estreptoquinasa,1 500 000UI,INY,12. Medicamentos cardiovasculares,12.5 Antitrombóticos
+Alteplasa,50mg,INY,12. Medicamentos cardiovasculares,12.5 Antitrombóticos
+Atorvastatina (como sal cálcica),10mg,TAB,12. Medicamentos cardiovasculares,12.6 Hipolipidemiantes
+Atorvastatina (como sal cálcica),20mg,TAB,12. Medicamentos cardiovasculares,12.6 Hipolipidemiantes
+Atorvastatina (como sal cálcica),40mg,TAB,12. Medicamentos cardiovasculares,12.6 Hipolipidemiantes
+Simvastatina,40mg,TAB,12. Medicamentos cardiovasculares,12.6 Hipolipidemiantes
+Simvastatina,20mg,TAB,12. Medicamentos cardiovasculares,12.6 Hipolipidemiantes
+Gemfibrozilo,600mg,TAB,12. Medicamentos cardiovasculares,12.6 Hipolipidemiantes
+Indometacina (como sal sódica),1mg,INY,12. Medicamentos cardiovasculares,12.7 Otros medicamentos cardiovasculares
+Nimodipino,200mcg/mL (0.2mg/mL),INY,12. Medicamentos cardiovasculares,12.7 Otros medicamentos cardiovasculares
+Nimodipino,30mg,TAB,12. Medicamentos cardiovasculares,12.7 Otros medicamentos cardiovasculares
+Clotrimazol,1%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.1 Antifúngicos
+Clotrimazol,1%,SOL TOP,13. Medicamentos dermatológicos (tópicos),13.1 Antifúngicos
+Ácido fusídico,2%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.2 Antiinfecciosos
+Mupirocina (como mupirocina cálcica),2%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.2 Antiinfecciosos
+Mupirocina,2%,UNG TOP,13. Medicamentos dermatológicos (tópicos),13.2 Antiinfecciosos
+Nitrofural,0.2%,POM,13. Medicamentos dermatológicos (tópicos),13.2 Antiinfecciosos
+Nitrofural,0.2%,POM,13. Medicamentos dermatológicos (tópicos),13.2 Antiinfecciosos
+Sulfadiazina de plata,1%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.2 Antiinfecciosos
+Sulfadiazina de plata,1%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.2 Antiinfecciosos
+Betametasona (como dipropionato),0.05%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.3 Antiinflamatorios y antipruriginosos
+Clobetasol propionato,0.05%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.3 Antiinflamatorios y antipruriginosos
+Hidrocortisona (como acetato),1%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.3 Antiinflamatorios y antipruriginosos
+Triamcinolona acetonido,0.025%,LOC,13. Medicamentos dermatológicos (tópicos),13.3 Antiinflamatorios y antipruriginosos
+Benzoilo peróxido,4-5%,GEL TOP,13. Medicamentos dermatológicos (tópicos),13.4 Medicamentos que afectan la diferenciación y proliferación de la piel
+Bencilo benzoato,25%,LOC,13. Medicamentos dermatológicos (tópicos),13.5 Escabicidas y pediculicidas
+Permetrina,1%,LOC,13. Medicamentos dermatológicos (tópicos),13.5 Escabicidas y pediculicidas
+Permetrina,5%,CRM TOP,13. Medicamentos dermatológicos (tópicos),13.5 Escabicidas y pediculicidas
+Acitretina,25mg,TAB,13. Medicamentos dermatológicos (tópicos),13.6 Otros medicamentos dermatológicos
+Isotretinoina,20mg,TAB,13. Medicamentos dermatológicos (tópicos),13.6 Otros medicamentos dermatológicos
+Óxido de zinc,10-40%,CRM TOP/POM/PAS,13. Medicamentos dermatológicos (tópicos),13.6 Otros medicamentos dermatológicos
+Nitrato de plata,,BARRA/LAPIZ,13. Medicamentos dermatológicos (tópicos),13.6 Otros medicamentos dermatológicos
+Fluoresceína sódica,10%,INY,14. Agentes de diagnóstico,14.1 Medicamentos oftálmicos
+Ciclopentolato clorhidrato,1%,SOL OFT,14. Agentes de diagnóstico,14.1 Medicamentos oftálmicos
+Fenilefrina clorhidrato,2.50%,SOL OFT,14. Agentes de diagnóstico,14.1 Medicamentos oftálmicos
+Bario sulfato,,LIQ ORAL,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Bario sulfato,,SUS REC,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iotalamato meglumina,60%,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iohexol,equiv 300mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iohexol,equiv 300mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iohexol,equiv 350mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iohexol,equiv 350mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iopamidol,equiv 300mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iopamidol,equiv 300mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iopamidol,equiv 370mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Iopamidol,equiv 370mg iodo/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Gadopentetato meglumina,469.01mg/mL,INY,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Bisacodilo,10mg,SUP,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Bisacodilo,5mg,TAB LIB MODIF,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Macrogol 3350 + potasio cloruro + sodio cloruro + sodio bicarbonato con o sin sodio sulfato,,PLV,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Sodio fosfato monobásico + sodio fosfato dibásico,16g + 6g/100mL,SOL REC,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Simeticona,80mg/mL o mas,LIQ ORAL,14. Agentes de diagnóstico,14.2 Medios de contraste radiológico
+Alcohol etílico,70°,SOL TOP,15. Antisépticos y desinfectantes,15.1 Antisépticos
+Clorhexidina gluconato,4%,SOL TOP,15. Antisépticos y desinfectantes,15.1 Antisépticos
+Peróxido de hidrógeno,3% (10vols),SOL TOP,15. Antisépticos y desinfectantes,15.1 Antisépticos
+Yodo-povidona,7-10%,SOL TOP,15. Antisépticos y desinfectantes,15.1 Antisépticos
+Yodo-povidona,7-10%,SOL TOP,15. Antisépticos y desinfectantes,15.1 Antisépticos
+Glutaral,2%,SOL,15. Antisépticos y desinfectantes,15.2 Desinfectantes
+Hipoclorito sódico,10%,SOL,15. Antisépticos y desinfectantes,15.2 Desinfectantes
+Espironolactona,100mg,TAB,16. Diuréticos,
+Espironolactona,25mg,TAB,16. Diuréticos,
+Furosemida,10mg/mL,INY,16. Diuréticos,
+Furosemida,20mg/5mL,LIQ ORAL,16. Diuréticos,
+Furosemida,40mg,TAB,16. Diuréticos,
+Hidroclorotiazida,12.5mg,TAB,16. Diuréticos,
+Hidroclorotiazida,25mg,TAB,16. Diuréticos,
+Manitol,0.2,INY,16. Diuréticos,
+Aluminio hidróxido + magnesio hidróxido,400mg + 400mg/5mL,LIQ ORAL,17. Medicamentos gastrointestinales,17.1.1. Antiácidos
+Bismuto subsalicilato,87.33mg/5mL,LIQ ORAL,17. Medicamentos gastrointestinales,17.1.1. Antiácidos
+Omeprazol,20mg,TAB LIB MODIF,17. Medicamentos gastrointestinales,17.1.2 Antiulcerosos
+Omeprazol (como sal sódica),40mg,INY,17. Medicamentos gastrointestinales,17.1.2 Antiulcerosos
+Ranitidina (como clorhidrato),25mg/mL,INY,17. Medicamentos gastrointestinales,17.1.2 Antiulcerosos
+Ranitidina (como clorhidrato),150mg,TAB,17. Medicamentos gastrointestinales,17.1.2 Antiulcerosos
+Ranitidina (como clorhidrato),300mg,TAB,17. Medicamentos gastrointestinales,17.1.2 Antiulcerosos
+Dimenhidrinato,10mg/mL,INY,17. Medicamentos gastrointestinales,17.2 Antieméticos
+Dimenhidrinato,50mg,TAB,17. Medicamentos gastrointestinales,17.2 Antieméticos
+Metoclopramida clorhidrato,5mg/mL,INY,17. Medicamentos gastrointestinales,17.2 Antieméticos
+Metoclopramida clorhidrato,5mg/5mL,LIQ ORAL,17. Medicamentos gastrointestinales,17.2 Antieméticos
+Metoclopramida clorhidrato,10mg,TAB,17. Medicamentos gastrointestinales,17.2 Antieméticos
+Ondansetron (como clorhidrato),8mg,TAB,17. Medicamentos gastrointestinales,17.2 Antieméticos
+Ondansetron (como clorhidrato),2mg/mL,INY,17. Medicamentos gastrointestinales,17.2 Antieméticos
+Sulfasalazina,500mg,TAB,17. Medicamentos gastrointestinales,17.3 Antiinflamatorios
+Mesalazina,500mg,SUP,17. Medicamentos gastrointestinales,17.3 Antiinflamatorios
+Atropina sulfato,250mcg/mL (0.25mg/mL),INY,17. Medicamentos gastrointestinales,17.4 Antiespasmódicos
+Atropina sulfato,500mcg/mL (0.5mg/mL),INY,17. Medicamentos gastrointestinales,17.4 Antiespasmódicos
+Escopolamina butilbromuro,20mg/mL,INY,17. Medicamentos gastrointestinales,17.4 Antiespasmódicos
+Escopolamina butilbromuro,10mg,TAB,17. Medicamentos gastrointestinales,17.4 Antiespasmódicos
+Glicerol,,SUP,17. Medicamentos gastrointestinales,17.5 Laxantes
+Lactulosa,3.1-3.7g/5mL,LIQ ORAL,17. Medicamentos gastrointestinales,17.5 Laxantes
+Sales de rehidratación oral,20.5g/L,PLV,17. Medicamentos gastrointestinales,17.6.1 Rehidratación oral
+Zinc sulfato,equiv 10mg Zn/5mL,LIQ ORAL,17. Medicamentos gastrointestinales,17.6.2 Medicamentos para la diarrea en niños
+Zinc sulfato,equiv 20mg Zn,TAB,17. Medicamentos gastrointestinales,17.6.2 Medicamentos para la diarrea en niños
+Monoetanolamina oleato,5%,INY,17. Medicamentos gastrointestinales,17.7 Otros medicamentos gastrointestinales
+Dexametasona,500mcg (0.5mg),TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Dexametasona,4mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Dexametasona fosfato (como sal sódica),2mg/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Dexametasona (como base o dexametasona fosfato sódico),2mg/5mL,LIQ ORAL,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Fludrocortisona acetato,100mcg (0.1mg),TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Hidrocortisona,20mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Hidrocortisona (como succinato sódico),100mg,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Metilprednisolona (como succinato sódico),125mg,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Metilprednisolona (como succinato sódico),500mg,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Prednisona,20mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Prednisona,50mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Prednisona,5mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Prednisona,5mg/5mL,LIQ ORAL,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Triamcinolona acetonido,10mg/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Triamcinolona acetonido,40mg/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Betametasona (como fosfato sódico),4mg/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.1 Hormonas suprarrenales y sucedáneos sintéticos
+Testosterona enantato,250mg/mL (equiv 180mg de testosterona/mL),INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.2 Andrógenos
+Etinilestradiol + levonorgestrel,30mcg + 150mcg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.3.1 Anticonceptivos hormonales orales
+Levonorgestrel,750mcg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.3.1 Anticonceptivos hormonales orales
+Estradiol cipionato + medroxiprogesterona acetato,5mg + 25mg,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.3.2 Anticonceptivos hormonales inyectables
+Medroxiprogesterona acetato,150mg/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.3.2 Anticonceptivos hormonales inyectables
+Noretisterona enantato,200mg/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.3.2 Anticonceptivos hormonales inyectables
+Etonogestrel,68mg,IMPLANTE,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.3.3 Anticonceptivos implantables
+Estradiol,1mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.4 Estrógenos
+Estriol,0.001,CRM VAG,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.4 Estrógenos
+Estrógenos conjugados naturales,625mcg (0.625mg),TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.4 Estrógenos
+Estrógenos conjugados + medroxiprogesterona acetato,625mcg (0.625mg) + 2.5mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.4 Estrógenos
+Medroxiprogesterona acetato,5mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.4 Estrógenos
+Glibenclamida,5mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Gliclazida,30mg,TAB LIB MODIF,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Gliclazida,60mg,TAB LIB MODIF,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Insulina humana (ADN recombinante),100UI/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Insulina isofana humana (NPH) (ADN recombinante),100UI/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Insulina glargina (ADN recombinante),100UI/mL,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Metformina clorhidrato,850mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Metformina clorhidrato,500mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Desmopresina acetato,10mcg/dosis,SPR NAS,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.5 Insulinas y otros antidiabéticos
+Clomifeno citrato,50mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.6 Inductores de la ovulación
+Medroxiprogesterona acetato,5mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.7 Progestágenos
+Progesterona,100mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.7 Progestágenos
+Levotiroxina sódica,50mcg (0.05mg),TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.8 Hormonas tiroideas y antitiroideas
+Levotiroxina sódica,75mcg (0.075mg),TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.8 Hormonas tiroideas y antitiroideas
+Levotiroxina sódica,100mcg (0.1mg),TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.8 Hormonas tiroideas y antitiroideas
+Tiamazol,5mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.8 Hormonas tiroideas y antitiroideas
+Tiamazol,20mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.8 Hormonas tiroideas y antitiroideas
+Bromocriptina (como mesilato),2.5mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.9 Inhibidores de la prolactina
+Cabergolina,500mcg (0.5mg),TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.9 Inhibidores de la prolactina
+Danazol,200mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.10 Hormonas gonadotrópicas e inhibidores gonadotrópicos
+Leuprorelina acetato,3.75mg,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.10 Hormonas gonadotrópicas e inhibidores gonadotrópicos
+Menotropina,75UI,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.10 Hormonas gonadotrópicas e inhibidores gonadotrópicos
+Gonadotrofina coriónica,5 000UI,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.10 Hormonas gonadotrópicas e inhibidores gonadotrópicos
+Ácido alendrónico (como alendronato sódico),70mg,TAB,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.11 Modificadores del metabolismo del calcio
+Ácido zoledrónico,4mg,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.11 Modificadores del metabolismo del calcio
+Pamidronato disódico,90mg,INY,"18. Hormonas, otros medicamentos endocrinos y anticonceptivos",18.11 Modificadores del metabolismo del calcio
+Derivado proteico purificado de tuberculina,,INY,19. Inmunológicos,19.1 Agentes de diagnóstico
+Suero antirrábico,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Suero antibotrópico[1],,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Suero anticrotálico5,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Suero antilachésico5,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Suero antiloxoscélico,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Antitoxina tetánica,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Antitoxina diftérica,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Inmunoglobulina anti-D (Rh0),,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Inmunoglobulina contra el tétanos,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Inmunoglobulina contra la hepatitis B,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Inmunoglobulina contra la rabia,,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Inmunoglobulina humana normal,5%,INY,19. Inmunológicos,19.2 Sueros e inmunoglobulinas
+Vacuna contra el tétanos[2],,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el neumococo (pediátrico),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el neumococo (adulto),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la difteria (pediátrico)6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la difteria (adulto)6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el meningococo,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el rotavirus,,LIQ ORAL,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el sarampión6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el Haemophilus influenzae tipo B (HIB)6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la fiebre amarilla,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la hepatitis A,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la hepatitis B (HVB pediátrico)6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la hepatitis B (HVB adulto)6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el virus de la influenza HSUR (pediátrico),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el virus de la influenza HSUR (adulto),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la tos ferina6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la poliomielitis (IPV),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la poliomielitis (OPV),,LIQ ORAL,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la rabia (preparado en cerebro ratón lactante),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la rabia inactivada (preparado en cultivo celular),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la rubeola6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la tuberculosis (BCG),,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra las parotiditis6,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra la varicela,,INY,19. Inmunológicos,19.3 Vacunas
+Vacuna contra el virus del papiloma humano,,INY,19. Inmunológicos,19.3 Vacunas
+Atracurio besilato,10mg/mL,INY,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Neostigmina bromuro,15mg,TAB,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Neostigmina metilsulfato,500mcg/mL (0.5mg/mL),INY,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Piridostigmina bromuro,1mg/mL,INY,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Piridostigmina bromuro,60mg,TAB,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Rocuronio bromuro,10mg/mL,INY,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Suxametonio cloruro,500mg,INY,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Vecuronio bromuro,4mg,INY,20. Inhibidores de la colinesterasa y relajantes musculares,20.1 Inhibidores de la colinesterasa y relajantes musculares de acción periférica
+Baclofeno,10mg,TAB,20. Inhibidores de la colinesterasa y relajantes musculares,20.2 Relajantes musculares de acción central
+Orfenadrina citrato,100mg,TAB LIB MODIF,20. Inhibidores de la colinesterasa y relajantes musculares,20.2 Relajantes musculares de acción central
+Orfenadrina citrato,30mg/mL,INY,20. Inhibidores de la colinesterasa y relajantes musculares,20.2 Relajantes musculares de acción central
+Aciclovir,3%,UNG OFT,21. Oftalmológicos,21.1 Antiinfecciosos
+Ciprofloxacino (como clorhidrato),0.30%,SOL OFT,21. Oftalmológicos,21.1 Antiinfecciosos
+Natamicina,5%,SUS OFT,21. Oftalmológicos,21.1 Antiinfecciosos
+Tetraciclina clorhidrato,1%,UNG OFT,21. Oftalmológicos,21.1 Antiinfecciosos
+Prednisolona acetato,1%,SUS OFT,21. Oftalmológicos,21.2 Antiinflamatorios
+Diclofenaco sódico,0.1%,SOL OFT,21. Oftalmológicos,21.2 Antiinflamatorios
+Proximetacaína clorhidrato,0.50%,SOL OFT,21. Oftalmológicos,21.3 Anestésicos locales
+Acetazolamida,250mg,TAB,21. Oftalmológicos,21.4 Mióticos y antiglaucomatosos
+Latanoprost,0.005%,SOL OFT,21. Oftalmológicos,21.4 Mióticos y antiglaucomatosos
+Pilocarpina clorhidrato,2%,SOL OFT,21. Oftalmológicos,21.4 Mióticos y antiglaucomatosos
+Timolol (como maleato),0.5%,SOL OFT,21. Oftalmológicos,21.4 Mióticos y antiglaucomatosos
+Dorzolamida,2%,SOL OFT,21. Oftalmológicos,21.4 Mióticos y antiglaucomatosos
+Carbacol,0.01%,SOL INTRAO,21. Oftalmológicos,21.4 Mióticos y antiglaucomatosos
+Atropina sulfato,1%,SOL OFT,21. Oftalmológicos,21.5 Midriáticos
+Tropicamida,1%,SOL OFT,21. Oftalmológicos,21.5 Midriáticos
+Bevacizumab,25mg/mL,INY,21. Oftalmológicos,21.6 Factor de crecimiento endotelial vascular
+Ketotifeno (como fumarato),0.03%,SOL OFT,21. Oftalmológicos,21.7 Descongestionantes y antialérgicos
+Hipromelosa,0.3%,SOL OFT,21. Oftalmológicos,21.8 Sustitutos lacrimales y otros oftalmológicos
+Hipromelosa,0.3%,GEL OFT,21. Oftalmológicos,21.8 Sustitutos lacrimales y otros oftalmológicos
+Ergometrina maleato,200mcg/mL (0.2mg/mL),INY,22. Oxitócicos y antioxitócicos,22.1 Oxitócicos
+Misoprostol,25mcg (0.025mg),TAB VAG,22. Oxitócicos y antioxitócicos,22.1 Oxitócicos
+Misoprostol,200mcg,TAB,22. Oxitócicos y antioxitócicos,22.1 Oxitócicos
+Oxitocina,10UI/mL,INY,22. Oxitócicos y antioxitócicos,22.1 Oxitócicos
+Isoxsuprina clorhidrato,10mg,TAB,22. Oxitócicos y antioxitócicos,22.2 Antioxitócicos
+Isoxsuprina clorhidrato,5mg/mL,INY,22. Oxitócicos y antioxitócicos,22.2 Antioxitócicos
+Nifedipino,10mg,TAB,22. Oxitócicos y antioxitócicos,22.2 Antioxitócicos
+Salbutamol (como sulfato),4mg,TAB,22. Oxitócicos y antioxitócicos,22.2 Antioxitócicos
+Solución concentrada para hemodiálisis (ácida),,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Solución concentrada para hemodiálisis con bicarbonato,formula estándar con 35-39mEq/L de bicarbonato,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Solución para diálisis peritoneal automatizada,1.5% de Glucosa,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Solución para diálisis peritoneal con sistema de desconexión con doble bolsa,1.5% de Glucosa,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Solución para diálisis peritoneal automatizada,2.5% de Glucosa,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Solución para diálisis peritoneal con sistema de desconexión con doble bolsa,2.5% de Glucosa,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Solución para diálisis peritoneal automatizada,4.25% de Glucosa,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Solución para diálisis peritoneal con sistema de desconexión con doble bolsa,4.25% de Glucosa,SOL DIA,23. Diálisis,23.1 Soluciones para diálisis
+Calcio carbonato,1.25g (equiv 500mg Ca),TAB,23. Diálisis,23.2 Medicamentos para el tratamiento de hiperfosfatemia
+Sevelamero clorhidrato o carbonato,800mg,TAB,23. Diálisis,23.2 Medicamentos para el tratamiento de hiperfosfatemia
+Clorpromazina clorhidrato,100mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Clorpromazina clorhidrato,25mg/mL,INY,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Clozapina,100mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Clozapina,25mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Flufenazina decanoato o enantato,25mg/mL,INY,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Haloperidol,5mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Haloperidol,10mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Haloperidol,2mg/mL,LIQ ORAL,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Haloperidol,5mg/mL,INY,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Haloperidol (como decanoato),50mg/mL,INY,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Periciazina,40mg/mL (1mg/gota),LIQ ORAL,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Periciazina,10mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Risperidona,2mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Sulpirida,200mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Tioridazina clorhidrato,100mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Trifluoperazina (como clorhidrato),5mg,TAB,24. Medicamentos psicoterapéuticos,24.1 Medicamentos utilizados en los trastornos psicóticos
+Amitriptilina clorhidrato,25mg,TAB,24. Medicamentos psicoterapéuticos,24.2.1 Medicamentos utilizados en trastornos depresivos
+Fluoxetina (como clorhidrato),20mg,TAB,24. Medicamentos psicoterapéuticos,24.2.1 Medicamentos utilizados en trastornos depresivos
+Mirtazapina,30mg,TAB,24. Medicamentos psicoterapéuticos,24.2.1 Medicamentos utilizados en trastornos depresivos
+Sertralina (como clorhidrato),50mg,TAB,24. Medicamentos psicoterapéuticos,24.2.1 Medicamentos utilizados en trastornos depresivos
+Carbamazepina,200mg,TAB,24. Medicamentos psicoterapéuticos,24.2.2 Medicamentos utilizados en trastornos bipolares
+Litio carbonato,300mg,TAB,24. Medicamentos psicoterapéuticos,24.2.2 Medicamentos utilizados en trastornos bipolares
+Valproato sódico,500mg,TAB LIB MODIF,24. Medicamentos psicoterapéuticos,24.2.2 Medicamentos utilizados en trastornos bipolares
+Alprazolam,500mcg (0.5mg),TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Clonazepam,2mg,TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Clobazam,10mg,TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Diazepam,5mg/mL,INY,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Diazepam,5mg,TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Diazepam,10mg,TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Levomepromazina (como maleato),100mg,TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Levomepromazina (como maleato),25mg,TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Zolpidem tartrato,10mg,TAB,24. Medicamentos psicoterapéuticos,24.3 Medicamentos utilizados en la ansiedad generalizada y los trastornos del sueño
+Clomipramina clorhidrato,25mg,TAB,24. Medicamentos psicoterapéuticos,24.4 Medicamentos utilizados en trastornos obsesivo compulsivos y ataques de pánico
+Disulfiram,500mg,TAB,24. Medicamentos psicoterapéuticos,24.5 Medicamentos utilizados en programas de dependencia
+Metilfenidato clorhidrato,10mg,TAB,24. Medicamentos psicoterapéuticos,24.6 Medicamentos utilizados en trastornos de hiperactividad
+Metilfenidato clorhidrato,20mg,TAB LIB MODIF,24. Medicamentos psicoterapéuticos,24.6 Medicamentos utilizados en trastornos de hiperactividad
+Aminofilina,25mg/mL,INY,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Beclometasona dipropionato,250mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Beclometasona dipropionato,50mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Budesonida,100mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Budesonida,200mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Epinefrina (como clorhidrato o tartrato ácido),1mg/mL,INY,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Fluticasona propionato + salmeterol (como xinafoato),250mcg + 25mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Fluticasona propionato + salmeterol (como xinafoato),125mcg + 25mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Ipratropio bromuro,20mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Salbutamol (como sulfato),100mcg/dosis,AER INH,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Salbutamol (como sulfato),5mg/mL,SOL NBZ,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Teofilina,125mg,TAB LIB MODIF,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Teofilina,250mg,TAB LIB MODIF,25. Medicamentos que actúan en las vías respiratorias,25.1 Antiasmáticos y medicamentos utilizados en la neumopatía obstructiva crónica
+Dextrometorfano bromhidrato,15mg/5mL,LIQ ORAL,25. Medicamentos que actúan en las vías respiratorias,25.2 Otros medicamentos que actúan en las vías respiratorias
+Surfactante pulmonar,,SOL INTRAT/SUS INTRAT,25. Medicamentos que actúan en las vías respiratorias,25.2 Otros medicamentos que actúan en las vías respiratorias
+Sales de rehidratación oral,20.5g/L,PLV,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.1 Orales
+Glucosa en agua,5%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Glucosa en agua,5%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Glucosa en agua,5%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Glucosa en agua,5%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Glucosa en agua,10%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Glucosa en agua,33.3%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Glucosa en agua,50%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Glucosa en agua + sodio cloruro,5% + 0.9%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Solución polielectrolítica,,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Potasio cloruro,20%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Solución Ringer lactato,,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Sodio bicarbonato,8.40%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Sodio cloruro,9%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Sodio cloruro,9%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Sodio cloruro,9%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Sodio cloruro,9%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Sodio cloruro,9%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Sodio cloruro,20%,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.2 Parenterales
+Agua para inyección,,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.3 Diversos
+Agua para inyección,,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.3 Diversos
+Agua para inyección,,INY,26. Soluciones correctoras de trastornos hidroelectrolíticos y del equilibrio ácido básico,26.3 Diversos
+Ácido ascórbico,100mg,TAB,27. Vitaminas y minerales,
+Ácido fólico,500mcg (0.5mg),TAB,27. Vitaminas y minerales,
+Calcio carbonato,1.25g (equiv 500mg Ca),TAB,27. Vitaminas y minerales,
+Calcio gluconato,10% (equiv 8.4mg/mL Ca),INY,27. Vitaminas y minerales,
+Calcitriol,1mcg/mL,INY,27. Vitaminas y minerales,
+Calcitriol,0.25mcg,TAB,27. Vitaminas y minerales,
+Ergocalciferol,1.25mg (50 000UI),TAB,27. Vitaminas y minerales,
+Ergocalciferol,250mcg/mL (10 000UI/mL),LIQ ORAL,27. Vitaminas y minerales,
+Hidroxocobalamina,1mg/mL,INY,27. Vitaminas y minerales,
+Nicotinamida,100mg,TAB,27. Vitaminas y minerales,
+Piridoxina clorhidrato,25mg,TAB,27. Vitaminas y minerales,
+Piridoxina clorhidrato,50mg,TAB,27. Vitaminas y minerales,
+Retinol (como palmitato),50 000UI,TAB,27. Vitaminas y minerales,
+Retinol (como palmitato),100 000UI,TAB,27. Vitaminas y minerales,
+Retinol (como palmitato),200 000UI,TAB,27. Vitaminas y minerales,
+Tiamina clorhidrato,100mg,TAB,27. Vitaminas y minerales,
+Tiamina clorhidrato,100mg/mL,INY,27. Vitaminas y minerales,
+Budesonida,100mcg/dosis,SPR NAS,"28. Medicamentos para condiciones en oído, nariz y garganta en niños",
+Ciprofloxacino (como clorhidrato),0.3%,SOL OTI,"28. Medicamentos para condiciones en oído, nariz y garganta en niños",
+Alprostadil,500mcg,INY,29. Medicamentos específicos para cuidado neonatal,29.1 Medicamentos administrados al neonato
+Cafeína citrato,20mg/mL (equiv 10mg cafeína/mL),INY,29. Medicamentos específicos para cuidado neonatal,29.1 Medicamentos administrados al neonato
+Cafeína citrato,20mg/mL (equiv 10mg cafeína/mL),LIQ ORAL,29. Medicamentos específicos para cuidado neonatal,29.1 Medicamentos administrados al neonato
+Ibuprofeno,5mg/mL,INY,29. Medicamentos específicos para cuidado neonatal,29.1 Medicamentos administrados al neonato
+Indometacina (como sal sódica),1mg,INY,29. Medicamentos específicos para cuidado neonatal,29.1 Medicamentos administrados al neonato
+Alopurinol,100mg,TAB,30. Medicamentos para enfermedades articulares,30.1 Antigotosos
+Alopurinol,300mg,TAB,30. Medicamentos para enfermedades articulares,30.1 Antigotosos
+Colchicina,500mcg (0.5mg),TAB,30. Medicamentos para enfermedades articulares,30.1 Antigotosos
+Cloroquina (como fosfato),150mg,TAB,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Azatioprina,50mg,TAB,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Aurotiomalato sódico,50mg/mL,INY,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Hidroxicloroquina sulfato,400mg (equiv 310mg hidroxicloroquina),TAB,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Leflunomida,20mg,TAB,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Metotrexato (como base o sal sódica),2.5mg,TAB,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Penicilamina,250mg,TAB,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Sulfasalazina,500mg,TAB,30. Medicamentos para enfermedades articulares,30.2 Antirreumáticos modificadores de la enfermedad
+Ácido acetilsalicílico,500mg,TAB,30. Medicamentos para enfermedades articulares,30.3 Artritis juvenil
+Adalimumab,40mg,INY,30. Medicamentos para enfermedades articulares,30.4 Inmunosupresores
+Infliximab,100mg,INY,30. Medicamentos para enfermedades articulares,30.4 Inmunosupresores
+Dimenhidrinato,10mg/mL,INY,31. Medicamentos antivertiginosos,
+Dimenhidrinato,50mg,TAB,31. Medicamentos antivertiginosos,
+Oxibutinina clorhidrato,5mg,TAB,32. Urológicos,32.1 Urológicos
+Potasio citrato,1080mg,TAB LIB MODIF,32. Urológicos,32.1 Urológicos
+Tamsulosina clorhidrato,400mcg (0.4mg),TAB LIB MODIF,32. Urológicos,32.2 Medicamentos utilizados en hipertrofia benigna de próstata
+Finasterida,5mg,TAB,32. Urológicos,32.2 Medicamentos utilizados en hipertrofia benigna de próstata

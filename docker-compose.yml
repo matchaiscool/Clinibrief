@@ -1,0 +1,172 @@
+services:
+  llm-init:
+    image: ollama/ollama:latest
+    restart: "no"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma3:4b}
+      MOCK_LLM: ${MOCK_LLM:-false}
+    volumes:
+      - ollama_models:/root/.ollama
+    networks:
+      - edge
+    entrypoint: ["/bin/sh", "-ec"]
+    command:
+      - |
+        if [ "$$MOCK_LLM" = "true" ]; then
+          echo "MOCK_LLM=true -> omitiendo inicializacion de modelo local"
+          exit 0
+        fi
+        ollama serve >/tmp/ollama-init.log 2>&1 &
+        SERVER_PID=$$!
+        trap 'kill $$SERVER_PID 2>/dev/null || true; wait $$SERVER_PID 2>/dev/null || true' EXIT
+        i=0
+        until ollama list >/dev/null 2>&1; do
+          i=$$((i + 1))
+          if [ "$$i" -ge 30 ]; then
+            echo "Error: timeout esperando a ollama serve durante init" >&2
+            exit 1
+          fi
+          sleep 1
+        done
+        if ollama list | awk 'NR>1 {print $$1}' | grep -Eq "^$${OLLAMA_MODEL}(:latest)?$$"; then
+          echo "Modelo $$OLLAMA_MODEL ya presente en volumen compartido"
+        else
+          echo "Descargando modelo local $$OLLAMA_MODEL..."
+          ollama pull "$$OLLAMA_MODEL"
+        fi
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  llm-engine:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    depends_on:
+      llm-init:
+        condition: service_completed_successfully
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OLLAMA_HOST: 0.0.0.0:11434
+      OLLAMA_KEEP_ALIVE: 10m
+    volumes:
+      - ollama_models:/root/.ollama
+    networks:
+      # Red estrictamente interna: sin salida a internet para proteger PHI
+      - clinicbrief_internal
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8000}:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-gemma3:4b}
+      LLM_BASE_URL: ${LLM_BASE_URL:-http://llm-engine:11434}
+      LLM_TIMEOUT_SECONDS: ${LLM_TIMEOUT_SECONDS:-120}
+      MOCK_LLM: ${MOCK_LLM:-false}
+      MAX_UPLOAD_MB: ${MAX_UPLOAD_MB:-10}
+      WHISPER_MODEL: ${WHISPER_MODEL:-base}
+      SQLITE_PATH: ${SQLITE_PATH:-/data/db/clinicbrief.sqlite}
+      UPLOAD_DIR: ${UPLOAD_DIR:-/data/uploads}
+      DCI_CATALOG_PATH: ${DCI_CATALOG_PATH:-/app/data/pnume_medicamentos.csv}
+      IPRESS_CATALOG_PATH: ${IPRESS_CATALOG_PATH:-/app/data/ipress_lima.csv}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    volumes:
+      - ./backend/app:/app/app
+      - ./backend/tests:/app/tests:ro
+      - ./backend/data:/app/data:ro
+      - ./fixtures:/app/fixtures:ro
+      - patient_data:/data
+      - whisper_cache:/root/.cache/huggingface
+    networks:
+      - edge
+      - clinicbrief_internal
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+        ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      backend:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-3000}:80"
+    volumes:
+      - ./frontend/src:/usr/share/nginx/html:ro
+    networks:
+      - edge
+    healthcheck:
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1/healthz >/dev/null 2>&1 || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 3
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "2"
+
+networks:
+  edge:
+    driver: bridge
+  clinicbrief_internal:
+    driver: bridge
+    internal: true
+
+volumes:
+  # Compartidos entre ramas/worktrees para no re-descargar modelos locales
+  ollama_models:
+    name: clinicbrief_ollama_models
+  whisper_cache:
+    name: clinicbrief_whisper_cache
+  # Aislado por COMPOSE_PROJECT_NAME para que cada rama tenga su propia BD/uploads de prueba
+  patient_data:
