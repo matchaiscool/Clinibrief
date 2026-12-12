@@ -19,7 +19,7 @@ health:
 	@curl -fsS http://127.0.0.1:$${BACKEND_PORT:-8000}/health && echo ""
 
 test:
-	docker compose exec backend pytest -q
+	docker compose exec backend sh -lc 'PYTHONPATH=/app pytest -q'
 
 config:
 	docker compose config -q && echo "docker-compose.yml OK"
