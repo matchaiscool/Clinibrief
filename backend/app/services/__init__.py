@@ -1,1 +1,1 @@
-"""Servicios de dominio de ClinicBrief."""
+"""Servicios de negocio de ClinicBrief."""

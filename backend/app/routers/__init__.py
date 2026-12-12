@@ -1,1 +1,1 @@
-"""Routers de FastAPI para ClinicBrief."""
+"""Routers HTTP de ClinicBrief."""
