@@ -3,41 +3,132 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClinicBrief · Prototipo Local</title>
+  <title>ClinicBrief · Ingesta Multimodal (US-01)</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
     header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem; }
     .badge { padding: 0.25rem 0.6rem; border-radius: 999px; font-size: 0.85rem; background: #ecfdf5; color: #065f46; }
     .card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+    .dropzone { border: 2px dashed #9ca3af; border-radius: 8px; padding: 2rem 1rem; text-align: center; cursor: pointer; background: #f9fafb; transition: border-color 0.15s, background 0.15s; }
+    .dropzone.dragover { border-color: #2563eb; background: #eff6ff; }
+    .alert { padding: 0.75rem 1rem; border-radius: 6px; margin-top: 0.75rem; display: none; }
+    .alert.error { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+    .alert.success { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
     button { padding: 0.5rem 0.9rem; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; }
+    button.primary { background: #2563eb; color: #fff; border-color: #2563eb; }
     button.danger { border-color: #ef4444; color: #b91c1c; }
-    pre { background: #f9fafb; padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+    pre { background: #f9fafb; padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; white-space: pre-wrap; }
+    ul { padding-left: 1.2rem; }
   </style>
 </head>
 <body>
   <header>
     <div>
       <h1 style="margin:0;">ClinicBrief</h1>
-      <small>Entorno local privacy-first (Fase 0)</small>
+      <small>Ingesta Multimodal Local (US-01) · Privacy-First</small>
     </div>
     <span id="privacy-badge" class="badge">Modo 100% Local</span>
   </header>
 
   <section class="card">
-    <h2>Estado del entorno</h2>
-    <p id="health-status">Consultando backend...</p>
-    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-      <button onclick="loadSample()">Cargar contrato sintético</button>
-      <button class="danger" onclick="purgeSession()">Purgar sesión local</button>
+    <h2>1. Subir receta o análisis de laboratorio</h2>
+    <p style="margin-top:0; color:#4b5563;">Formatos permitidos: <strong>JPG, PNG, PDF</strong> (máximo 10 MB).</p>
+
+    <div id="dropzone" class="dropzone" tabindex="0">
+      Arrastra aquí tu archivo o haz clic para seleccionarlo
+      <input id="file-input" type="file" accept=".jpg,.jpeg,.png,.pdf" style="display:none;" />
+    </div>
+
+    <div id="upload-feedback" class="alert" role="alert"></div>
+
+    <div style="margin-top:1rem;">
+      <strong>Transcripción / Texto crudo extraído:</strong>
+      <pre id="ocr-output">Aún no se ha procesado ningún documento.</pre>
     </div>
   </section>
 
   <section class="card">
-    <h2>Salida de prueba</h2>
-    <pre id="output">Presiona "Cargar contrato sintético" para verificar /api/contracts/sample.</pre>
+    <h2>2. Documentos registrados en la sesión</h2>
+    <ul id="sources-list"><li>Sin documentos aún.</li></ul>
+  </section>
+
+  <section class="card">
+    <h2>Estado del entorno</h2>
+    <p id="health-status">Consultando backend...</p>
+    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+      <button class="danger" onclick="purgeSession()">Purgar sesión local</button>
+    </div>
   </section>
 
   <script>
+    const ALLOWED_EXT = ['.jpg', '.jpeg', '.png', '.pdf'];
+    const MAX_BYTES = 10 * 1024 * 1024;
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('file-input');
+    const feedback = document.getElementById('upload-feedback');
+
+    function showFeedback(message, type) {
+      feedback.textContent = message;
+      feedback.className = `alert ${type}`;
+    }
+
+    async function handleFile(file) {
+      if (!file) return;
+      const lower = file.name.toLowerCase();
+      const validExt = ALLOWED_EXT.some(ext => lower.endsWith(ext));
+      if (!validExt) {
+        showFeedback('Formato no soportado. Solo se permiten JPG, PNG o PDF.', 'error');
+        return;
+      }
+      if (file.size > MAX_BYTES) {
+        showFeedback('El archivo excede el tamaño máximo permitido de 10 MB.', 'error');
+        return;
+      }
+
+      showFeedback('Procesando documento localmente...', 'success');
+      const formData = new FormData();
+      formData.append('file', file);
+
+      try {
+        const res = await fetch('/api/ingest/document', { method: 'POST', body: formData });
+        const data = await res.json();
+        if (!res.ok) {
+          showFeedback(data.detail || 'Error al procesar el archivo.', 'error');
+          return;
+        }
+        showFeedback(`Documento guardado con source_id: ${data.source_id} (${data.ocr_mode})`, 'success');
+        document.getElementById('ocr-output').textContent = data.raw_text;
+        await refreshSources();
+      } catch (err) {
+        showFeedback('Error de conexión con el backend local.', 'error');
+      }
+    }
+
+    dropzone.addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', (e) => handleFile(e.target.files[0]));
+    dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
+    dropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('dragover');
+      handleFile(e.dataTransfer.files[0]);
+    });
+
+    async function refreshSources() {
+      try {
+        const res = await fetch('/api/ingest/sources');
+        const items = await res.json();
+        const list = document.getElementById('sources-list');
+        if (!items.length) {
+          list.innerHTML = '<li>Sin documentos aún.</li>';
+          return;
+        }
+        list.innerHTML = items.map(
+          item => `<li><code>${item.source_id}</code> · ${item.source_type} · ${item.ocr_mode} · ${item.file_size_bytes} bytes</li>`
+        ).join('');
+      } catch (_) {}
+    }
+
     async function checkHealth() {
       try {
         const res = await fetch('/health');
@@ -49,19 +140,15 @@
       }
     }
 
-    async function loadSample() {
-      const res = await fetch('/api/contracts/sample');
-      const data = await res.json();
-      document.getElementById('output').textContent = JSON.stringify(data, null, 2);
-    }
-
     async function purgeSession() {
-      const res = await fetch('/api/session', { method: 'DELETE' });
-      const data = await res.json();
-      document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+      await fetch('/api/session', { method: 'DELETE' });
+      document.getElementById('ocr-output').textContent = 'Sesión purgada.';
+      feedback.className = 'alert';
+      await refreshSources();
     }
 
     checkHealth();
+    refreshSources();
   </script>
 </body>
 </html>
