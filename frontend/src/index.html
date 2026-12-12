@@ -12,6 +12,16 @@
     button { padding: 0.5rem 0.9rem; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; }
     button.danger { border-color: #ef4444; color: #b91c1c; }
     pre { background: #f9fafb; padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+    dialog { max-width: 720px; width: calc(100% - 2rem); border: 1px solid #d1d5db; border-radius: 10px; }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
+    mark { background: #fde68a; color: #111827; }
+    .actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    @media print {
+      body { max-width: none; margin: 0; color: #111827; }
+      header button, .actions, #source-dialog, #output-card { display: none !important; }
+      .card { border: 0; margin: 0; padding: 0.25rem 0; break-inside: avoid; }
+      header { margin-bottom: 0.5rem; }
+    }
   </style>
 </head>
 <body>
@@ -26,16 +36,31 @@
   <section class="card">
     <h2>Estado del entorno</h2>
     <p id="health-status">Consultando backend...</p>
-    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
+    <div class="actions">
       <button onclick="loadSample()">Cargar contrato sintético</button>
+      <button onclick="window.print()">Imprimir / PDF 1 pagina</button>
       <button class="danger" onclick="purgeSession()">Purgar sesión local</button>
     </div>
   </section>
 
-  <section class="card">
+  <section class="card" id="output-card">
     <h2>Salida de prueba</h2>
     <pre id="output">Presiona "Cargar contrato sintético" para verificar /api/contracts/sample.</pre>
   </section>
+
+  <section class="card" id="summary-card" hidden>
+    <h2>Resumen clínico</h2>
+    <div id="summary-content"></div>
+  </section>
+
+  <dialog id="source-dialog">
+    <h2>Ver fuente</h2>
+    <p id="source-meta"></p>
+    <pre id="source-content"></pre>
+    <div class="actions">
+      <button onclick="document.getElementById('source-dialog').close()">Cerrar</button>
+    </div>
+  </dialog>
 
   <script>
     async function checkHealth() {
@@ -53,6 +78,70 @@
       const res = await fetch('/api/contracts/sample');
       const data = await res.json();
       document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+      renderSummary(data);
+    }
+
+    function renderSummary(summary) {
+      const card = document.getElementById('summary-card');
+      const target = document.getElementById('summary-content');
+      card.hidden = false;
+
+      function section(title, items) {
+        const rows = (items || []).map((item) => `
+          <div>
+            <strong>${escapeHtml(item.value)}</strong>
+            <button onclick='openSource(${JSON.stringify(item.source_id)}, ${JSON.stringify(item.evidence_quote || "")})'>
+              Ver fuente
+            </button>
+          </div>
+        `).join('');
+        return `<h3>${escapeHtml(title)}</h3>${rows || '<p>Sin registros</p>'}`;
+      }
+
+      const alerts = (summary.alerts || []).map((alert) =>
+        `<p><strong>Alerta:</strong> ${escapeHtml(alert.message)}</p>`
+      ).join('');
+      target.innerHTML =
+        alerts +
+        section('Alergias', summary.allergies) +
+        section('Medicacion activa', summary.active_medications) +
+        section('Medicacion previa', summary.previous_medications) +
+        section('Cronologia', summary.timeline) +
+        section('Resultados de laboratorio', summary.lab_results);
+    }
+
+    function escapeHtml(value) {
+      const node = document.createElement('span');
+      node.textContent = value == null ? '' : String(value);
+      return node.innerHTML;
+    }
+
+    async function openSource(sourceId, evidenceQuote) {
+      const params = evidenceQuote ? `?evidence_quote=${encodeURIComponent(evidenceQuote)}` : '';
+      const res = await fetch(`/api/sources/${encodeURIComponent(sourceId)}${params}`);
+      const dialog = document.getElementById('source-dialog');
+      if (!res.ok) {
+        document.getElementById('source-meta').textContent = `Fuente ${sourceId}: original no registrado`;
+        document.getElementById('source-content').textContent =
+          'La fuente original no esta disponible en esta sesion.';
+        dialog.showModal();
+        return;
+      }
+      const detail = await res.json();
+      document.getElementById('source-meta').textContent =
+        `Fuente ${detail.source_id} | ${detail.source_type}`;
+      const text = detail.text || 'Archivo original disponible; no hay texto literal registrado.';
+      if (detail.highlight && detail.highlight.found) {
+        const start = detail.highlight.start;
+        const end = detail.highlight.end;
+        document.getElementById('source-content').innerHTML =
+          escapeHtml(text.slice(0, start)) +
+          `<mark>${escapeHtml(text.slice(start, end))}</mark>` +
+          escapeHtml(text.slice(end));
+      } else {
+        document.getElementById('source-content').textContent = text;
+      }
+      dialog.showModal();
     }
 
     async function purgeSession() {
