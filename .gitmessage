@@ -1,0 +1,10 @@
+# <tipo>(<alcance>): <descripción corta en imperativo y minúscula, max 72 chars>
+#
+# Tipos: feat | fix | infra | schema | test | docs | refactor | chore
+# Alcances: us-01..us-08 | epic-1..epic-4 | docker | models | contracts | privacy | ui | docs
+#
+# Reglas rápidas:
+# - No mezcles cambios de docker-compose.yml (infra) con features (us-XX).
+# - Verifica que no incluyas PHI/datos reales de pacientes ni .env.
+#
+# Refs: US-XX
