@@ -9,6 +9,8 @@ from app.config import get_settings
 from app.privacy import get_safe_logger, purge_session_storage
 from app.routers.ingest import router as ingest_router
 from app.routers.epic2 import router as epic2_router
+from app.routers.epic3 import router as epic3_router
+from app.routers.epic4 import router as epic4_router
 from app.schemas import ClinicalSummary
 
 settings = get_settings()
@@ -21,6 +23,8 @@ app = FastAPI(
 )
 app.include_router(ingest_router)
 app.include_router(epic2_router)
+app.include_router(epic3_router)
+app.include_router(epic4_router)
 
 
 @app.get("/health")
@@ -64,8 +68,3 @@ def get_synthetic_sample() -> ClinicalSummary:
     sample_path = Path("/app/fixtures/synthetic/sample_summary.json")
     data = json.loads(sample_path.read_text(encoding="utf-8"))
     return ClinicalSummary.model_validate(data)
-
-
-from app.routers.epic3 import router as epic3_router
-
-app.include_router(epic3_router)
