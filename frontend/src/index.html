@@ -109,6 +109,7 @@
     const dropzone = document.getElementById('dropzone');
     const fileInput = document.getElementById('file-input');
     const feedback = document.getElementById('upload-feedback');
+    const pass1Results = [];
 
     function showFeedback(message, type) {
       feedback.textContent = message;
@@ -142,6 +143,7 @@
         showFeedback(`Documento guardado con source_id: ${data.source_id} (${data.ocr_mode})`, 'success');
         document.getElementById('ocr-output').textContent = data.raw_text;
         await refreshSources();
+        await processClinicalSource(data, showFeedback);
       } catch (err) {
         showFeedback('Error de conexión con el backend local.', 'error');
       }
@@ -170,6 +172,39 @@
           item => `<li><code>${item.source_id}</code> · ${item.source_type} · ${item.ocr_mode} · ${item.file_size_bytes} bytes</li>`
         ).join('');
       } catch (_) {}
+    }
+
+    async function processClinicalSource(source, reportError) {
+      let addedToResults = false;
+      try {
+        const extraction = await fetch('/api/pass1/extract', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ source_id: source.source_id, raw_text: source.raw_text }),
+        });
+        if (!extraction.ok) {
+          const error = await extraction.json();
+          throw new Error(error.detail || 'No se pudo extraer la información clínica.');
+        }
+        pass1Results.push(await extraction.json());
+        addedToResults = true;
+
+        const consolidation = await fetch('/api/pass2/consolidate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ pass1_results: pass1Results }),
+        });
+        if (!consolidation.ok) {
+          const error = await consolidation.json();
+          throw new Error(error.detail || 'No se pudo consolidar el resumen clínico.');
+        }
+        renderSummary(await consolidation.json());
+      } catch (error) {
+        if (addedToResults) {
+          pass1Results.pop();
+        }
+        reportError(`Fuente guardada; falló la extracción o consolidación: ${error.message}`, 'error');
+      }
     }
 
     async function checkHealth() {
@@ -278,6 +313,8 @@
         document.getElementById('ocr-output').textContent = 'Sesión purgada.';
         feedback.className = 'alert';
         document.getElementById('voice-feedback').className = 'alert';
+        pass1Results.length = 0;
+        document.getElementById('summary-card').hidden = true;
         await refreshSources();
       } catch (error) {
         document.getElementById('health-status').textContent = error.message;
@@ -315,6 +352,7 @@
         showVoiceFeedback(`Apunte guardado con source_id: ${data.source_id}`, 'success');
         document.getElementById('ocr-output').textContent = data.raw_text;
         await refreshSources();
+        await processClinicalSource(data, showVoiceFeedback);
       } catch (_) {
         showVoiceFeedback('Error de conexión con el backend local.', 'error');
       }
@@ -334,6 +372,7 @@
         showVoiceFeedback(`Nota de voz guardada (${data.source_id} · ${data.ocr_mode})`, 'success');
         document.getElementById('ocr-output').textContent = data.raw_text;
         await refreshSources();
+        await processClinicalSource(data, showVoiceFeedback);
       } catch (_) {
         showVoiceFeedback('Error de conexión con el backend local.', 'error');
       }
