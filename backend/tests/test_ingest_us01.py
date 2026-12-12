@@ -2,7 +2,7 @@
 
 import asyncio
 from pathlib import Path
-import fitz
+import pymupdf
 import pytest
 
 from app.config import Settings
@@ -46,7 +46,7 @@ def test_upload_valid_png_assigns_source_id_and_persists(tmp_path: Path) -> None
 def test_upload_valid_pdf_extracts_embedded_text(tmp_path: Path) -> None:
     """Un PDF valido con texto nativo extrae su contenido con PyMuPDF."""
     settings = _make_settings(tmp_path, mock_llm=False)
-    doc = fitz.open()
+    doc = pymupdf.open()
     page = doc.new_page()
     page.insert_text((72, 72), "Hemoglobina 13.1 g/dL")
     pdf_bytes = doc.tobytes()

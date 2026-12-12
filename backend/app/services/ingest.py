@@ -6,7 +6,7 @@ from functools import lru_cache
 from pathlib import Path
 import time
 import uuid
-import fitz
+import pymupdf
 import httpx
 
 from app.config import Settings
@@ -124,7 +124,7 @@ async def _transcribe_image_with_ollama(image_bytes: bytes, settings: Settings) 
 
 async def _extract_pdf_text(pdf_bytes: bytes, settings: Settings) -> tuple[str, str]:
     """Extrae texto nativo de PDF con PyMuPDF; si es escaneado, usa OCR multimodal."""
-    doc = fitz.open(stream=pdf_bytes, filetype="pdf")
+    doc = pymupdf.open(stream=pdf_bytes, filetype="pdf")
     try:
         pages_text = [page.get_text("text").strip() for page in doc]
         combined = "\n\n".join(part for part in pages_text if part)
