@@ -3,41 +3,210 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClinicBrief · Prototipo Local</title>
+  <title>ClinicBrief · Ingesta Multimodal (US-01)</title>
   <style>
-    body { font-family: system-ui, -apple-system, sans-serif; max-width: 860px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 900px; margin: 2rem auto; padding: 0 1rem; color: #1f2937; }
     header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #e5e7eb; padding-bottom: 1rem; }
     .badge { padding: 0.25rem 0.6rem; border-radius: 999px; font-size: 0.85rem; background: #ecfdf5; color: #065f46; }
     .card { border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin-top: 1rem; }
+    .dropzone { border: 2px dashed #9ca3af; border-radius: 8px; padding: 2rem 1rem; text-align: center; cursor: pointer; background: #f9fafb; transition: border-color 0.15s, background 0.15s; }
+    .dropzone.dragover { border-color: #2563eb; background: #eff6ff; }
+    .alert { padding: 0.75rem 1rem; border-radius: 6px; margin-top: 0.75rem; display: none; }
+    .alert.error { display: block; background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; }
+    .alert.success { display: block; background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
     button { padding: 0.5rem 0.9rem; border-radius: 6px; border: 1px solid #d1d5db; background: #fff; cursor: pointer; }
+    button.primary { background: #2563eb; color: #fff; border-color: #2563eb; }
     button.danger { border-color: #ef4444; color: #b91c1c; }
-    pre { background: #f9fafb; padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; }
+    pre { background: #f9fafb; padding: 0.75rem; border-radius: 6px; overflow-x: auto; font-size: 0.85rem; white-space: pre-wrap; }
+    ul { padding-left: 1.2rem; }
+    dialog { max-width: 720px; width: calc(100% - 2rem); border: 1px solid #d1d5db; border-radius: 10px; }
+    dialog::backdrop { background: rgba(15, 23, 42, 0.55); }
+    mark { background: #fde68a; color: #111827; }
+    .actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    @media print {
+      body { max-width: none; margin: 0; color: #111827; }
+      body > :not(header):not(#summary-card) { display: none !important; }
+      #summary-card { display: block !important; border: 0; margin: 0; padding: 0.25rem 0; }
+      #summary-card .card { border: 0; }
+      header { margin-bottom: 0.5rem; }
+    }
   </style>
 </head>
 <body>
   <header>
     <div>
       <h1 style="margin:0;">ClinicBrief</h1>
-      <small>Entorno local privacy-first (Fase 0)</small>
+      <small>Ingesta Multimodal Local (US-01) · Privacy-First</small>
     </div>
     <span id="privacy-badge" class="badge">Modo 100% Local</span>
   </header>
 
   <section class="card">
-    <h2>Estado del entorno</h2>
-    <p id="health-status">Consultando backend...</p>
-    <div style="display:flex; gap:0.5rem; flex-wrap:wrap;">
-      <button onclick="loadSample()">Cargar contrato sintético</button>
-      <button class="danger" onclick="purgeSession()">Purgar sesión local</button>
+    <h2>1. Subir receta o análisis de laboratorio</h2>
+    <p style="margin-top:0; color:#4b5563;">Formatos permitidos: <strong>JPG, PNG, PDF</strong> (máximo 10 MB).</p>
+
+    <div id="dropzone" class="dropzone" tabindex="0">
+      Arrastra aquí tu archivo o haz clic para seleccionarlo
+      <input id="file-input" type="file" accept=".jpg,.jpeg,.png,.pdf" style="display:none;" />
+    </div>
+
+    <div id="upload-feedback" class="alert" role="alert"></div>
+
+    <div style="margin-top:1rem;">
+      <strong>Transcripción / Texto crudo extraído:</strong>
+      <pre id="ocr-output">Aún no se ha procesado ningún documento.</pre>
     </div>
   </section>
 
   <section class="card">
-    <h2>Salida de prueba</h2>
-    <pre id="output">Presiona "Cargar contrato sintético" para verificar /api/contracts/sample.</pre>
+    <h2>2. Nota de voz o apunte rápido (US-02)</h2>
+    <div style="display:flex; flex-direction:column; gap:0.6rem;">
+      <textarea id="quick-text" rows="3" placeholder="Ej: Amanecí con fiebre de 38.5 y tomé paracetamol 500 mg" style="width:100%; padding:0.5rem; border-radius:6px; border:1px solid #d1d5db; font-family:inherit;"></textarea>
+      <div style="display:flex; gap:0.5rem; flex-wrap:wrap; align-items:center;">
+        <button class="primary" onclick="sendQuickText()">Guardar apunte</button>
+        <button id="record-btn" onclick="toggleRecording()">Grabar nota de voz</button>
+        <label style="font-size:0.85rem; color:#4b5563;">
+          o subir audio:
+          <input id="audio-input" type="file" accept=".webm,.wav,.mp3,.ogg,.m4a" />
+        </label>
+      </div>
+    </div>
+    <div id="voice-feedback" class="alert" role="alert"></div>
   </section>
 
+  <section class="card">
+    <h2>3. Documentos y notas registrados en la sesión</h2>
+    <ul id="sources-list"><li>Sin documentos aún.</li></ul>
+  </section>
+
+  <section class="card">
+    <h2>Estado del entorno</h2>
+    <p id="health-status">Consultando backend...</p>
+    <div class="actions">
+      <button onclick="loadSample()">Cargar resumen sintético</button>
+      <button onclick="window.print()">Imprimir / PDF 1 página</button>
+      <button class="danger" onclick="purgeSession()">Purgar sesión local</button>
+    </div>
+  </section>
+
+  <section class="card" id="summary-card" hidden>
+    <h2>Resumen clínico</h2>
+    <div id="summary-content"></div>
+  </section>
+
+  <dialog id="source-dialog">
+    <h2>Ver fuente</h2>
+    <p id="source-meta"></p>
+    <pre id="source-content"></pre>
+    <div class="actions">
+      <button onclick="document.getElementById('source-dialog').close()">Cerrar</button>
+    </div>
+  </dialog>
+
   <script>
+    const ALLOWED_EXT = ['.jpg', '.jpeg', '.png', '.pdf'];
+    const MAX_BYTES = 10 * 1024 * 1024;
+    const dropzone = document.getElementById('dropzone');
+    const fileInput = document.getElementById('file-input');
+    const feedback = document.getElementById('upload-feedback');
+    const pass1Results = [];
+
+    function showFeedback(message, type) {
+      feedback.textContent = message;
+      feedback.className = `alert ${type}`;
+    }
+
+    async function handleFile(file) {
+      if (!file) return;
+      const lower = file.name.toLowerCase();
+      const validExt = ALLOWED_EXT.some(ext => lower.endsWith(ext));
+      if (!validExt) {
+        showFeedback('Formato no soportado. Solo se permiten JPG, PNG o PDF.', 'error');
+        return;
+      }
+      if (file.size > MAX_BYTES) {
+        showFeedback('El archivo excede el tamaño máximo permitido de 10 MB.', 'error');
+        return;
+      }
+
+      showFeedback('Procesando documento localmente...', 'success');
+      const formData = new FormData();
+      formData.append('file', file);
+
+      try {
+        const res = await fetch('/api/ingest/document', { method: 'POST', body: formData });
+        const data = await res.json();
+        if (!res.ok) {
+          showFeedback(data.detail || 'Error al procesar el archivo.', 'error');
+          return;
+        }
+        showFeedback(`Documento guardado con source_id: ${data.source_id} (${data.ocr_mode})`, 'success');
+        document.getElementById('ocr-output').textContent = data.raw_text;
+        await refreshSources();
+        await processClinicalSource(data, showFeedback);
+      } catch (err) {
+        showFeedback('Error de conexión con el backend local.', 'error');
+      }
+    }
+
+    dropzone.addEventListener('click', () => fileInput.click());
+    fileInput.addEventListener('change', (e) => handleFile(e.target.files[0]));
+    dropzone.addEventListener('dragover', (e) => { e.preventDefault(); dropzone.classList.add('dragover'); });
+    dropzone.addEventListener('dragleave', () => dropzone.classList.remove('dragover'));
+    dropzone.addEventListener('drop', (e) => {
+      e.preventDefault();
+      dropzone.classList.remove('dragover');
+      handleFile(e.dataTransfer.files[0]);
+    });
+
+    async function refreshSources() {
+      try {
+        const res = await fetch('/api/ingest/sources');
+        const items = await res.json();
+        const list = document.getElementById('sources-list');
+        if (!items.length) {
+          list.innerHTML = '<li>Sin documentos aún.</li>';
+          return;
+        }
+        list.innerHTML = items.map(
+          item => `<li><code>${item.source_id}</code> · ${item.source_type} · ${item.ocr_mode} · ${item.file_size_bytes} bytes</li>`
+        ).join('');
+      } catch (_) {}
+    }
+
+    async function processClinicalSource(source, reportError) {
+      let addedToResults = false;
+      try {
+        const extraction = await fetch('/api/pass1/extract', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ source_id: source.source_id, raw_text: source.raw_text }),
+        });
+        if (!extraction.ok) {
+          const error = await extraction.json();
+          throw new Error(error.detail || 'No se pudo extraer la información clínica.');
+        }
+        pass1Results.push(await extraction.json());
+        addedToResults = true;
+
+        const consolidation = await fetch('/api/pass2/consolidate', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ pass1_results: pass1Results }),
+        });
+        if (!consolidation.ok) {
+          const error = await consolidation.json();
+          throw new Error(error.detail || 'No se pudo consolidar el resumen clínico.');
+        }
+        renderSummary(await consolidation.json());
+      } catch (error) {
+        if (addedToResults) {
+          pass1Results.pop();
+        }
+        reportError(`Fuente guardada; falló la extracción o consolidación: ${error.message}`, 'error');
+      }
+    }
+
     async function checkHealth() {
       try {
         const res = await fetch('/health');
@@ -50,18 +219,201 @@
     }
 
     async function loadSample() {
-      const res = await fetch('/api/contracts/sample');
-      const data = await res.json();
-      document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+      const target = document.getElementById('summary-content');
+      try {
+        const res = await fetch('/api/contracts/sample');
+        if (!res.ok) {
+          throw new Error('No se pudo cargar el resumen sintético.');
+        }
+        renderSummary(await res.json());
+      } catch (error) {
+        target.textContent = error.message;
+        document.getElementById('summary-card').hidden = false;
+      }
+    }
+
+    function renderSummary(summary) {
+      const card = document.getElementById('summary-card');
+      const target = document.getElementById('summary-content');
+      card.hidden = false;
+      target.replaceChildren();
+
+      function addSection(title, items) {
+        const heading = document.createElement('h3');
+        heading.textContent = title;
+        target.appendChild(heading);
+        if (!items || items.length === 0) {
+          const empty = document.createElement('p');
+          empty.textContent = 'Sin registros';
+          target.appendChild(empty);
+          return;
+        }
+        items.forEach((item) => {
+          const row = document.createElement('p');
+          const value = document.createElement('strong');
+          value.textContent = item.value;
+          const sourceButton = document.createElement('button');
+          sourceButton.textContent = 'Ver fuente';
+          sourceButton.addEventListener('click', () =>
+            openSource(item.source_id, item.evidence_quote || '')
+          );
+          row.append(value, document.createTextNode(' '), sourceButton);
+          target.appendChild(row);
+        });
+      }
+
+      (summary.alerts || []).forEach((alert) => {
+        const message = document.createElement('p');
+        message.textContent = `Alerta: ${alert.message}`;
+        target.appendChild(message);
+      });
+      addSection('Alergias', summary.allergies);
+      addSection('Medicacion activa', summary.active_medications);
+      addSection('Medicacion previa', summary.previous_medications);
+      addSection('Cronologia', summary.timeline);
+      addSection('Resultados de laboratorio', summary.lab_results);
+    }
+
+    async function openSource(sourceId, evidenceQuote) {
+      const params = evidenceQuote ? `?evidence_quote=${encodeURIComponent(evidenceQuote)}` : '';
+      const res = await fetch(`/api/sources/${encodeURIComponent(sourceId)}${params}`);
+      const dialog = document.getElementById('source-dialog');
+      if (!res.ok) {
+        document.getElementById('source-meta').textContent = `Fuente ${sourceId}: original no registrado`;
+        document.getElementById('source-content').textContent =
+          'La fuente original no esta disponible en esta sesion.';
+        dialog.showModal();
+        return;
+      }
+      const detail = await res.json();
+      document.getElementById('source-meta').textContent =
+        `Fuente ${detail.source_id} | ${detail.source_type}`;
+      const text = detail.text || 'Archivo original disponible; no hay texto literal registrado.';
+      if (detail.highlight && detail.highlight.found) {
+        const start = detail.highlight.start;
+        const end = detail.highlight.end;
+        const content = document.getElementById('source-content');
+        content.replaceChildren(
+          document.createTextNode(text.slice(0, start)),
+          Object.assign(document.createElement('mark'), { textContent: text.slice(start, end) }),
+          document.createTextNode(text.slice(end))
+        );
+      } else {
+        document.getElementById('source-content').textContent = text;
+      }
+      dialog.showModal();
     }
 
     async function purgeSession() {
-      const res = await fetch('/api/session', { method: 'DELETE' });
-      const data = await res.json();
-      document.getElementById('output').textContent = JSON.stringify(data, null, 2);
+      try {
+        const res = await fetch('/api/session', { method: 'DELETE' });
+        if (!res.ok) {
+          throw new Error('No se pudo purgar la sesión.');
+        }
+        document.getElementById('ocr-output').textContent = 'Sesión purgada.';
+        feedback.className = 'alert';
+        document.getElementById('voice-feedback').className = 'alert';
+        pass1Results.length = 0;
+        document.getElementById('summary-card').hidden = true;
+        await refreshSources();
+      } catch (error) {
+        document.getElementById('health-status').textContent = error.message;
+      }
     }
 
+    let mediaRecorder = null;
+    let audioChunks = [];
+
+    function showVoiceFeedback(message, type) {
+      const el = document.getElementById('voice-feedback');
+      el.textContent = message;
+      el.className = `alert ${type}`;
+    }
+
+    async function sendQuickText() {
+      const input = document.getElementById('quick-text');
+      const text = input.value.trim();
+      if (!text) {
+        showVoiceFeedback('Escribe un apunte antes de guardar.', 'error');
+        return;
+      }
+      try {
+        const res = await fetch('/api/ingest/text', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ text }),
+        });
+        const data = await res.json();
+        if (!res.ok) {
+          showVoiceFeedback(data.detail || 'No se pudo guardar el apunte.', 'error');
+          return;
+        }
+        input.value = '';
+        showVoiceFeedback(`Apunte guardado con source_id: ${data.source_id}`, 'success');
+        document.getElementById('ocr-output').textContent = data.raw_text;
+        await refreshSources();
+        await processClinicalSource(data, showVoiceFeedback);
+      } catch (_) {
+        showVoiceFeedback('Error de conexión con el backend local.', 'error');
+      }
+    }
+
+    async function uploadAudioBlob(blob, filename) {
+      const formData = new FormData();
+      formData.append('file', blob, filename);
+      showVoiceFeedback('Transcribiendo nota de voz localmente...', 'success');
+      try {
+        const res = await fetch('/api/ingest/voice', { method: 'POST', body: formData });
+        const data = await res.json();
+        if (!res.ok) {
+          showVoiceFeedback(data.detail || 'Error al procesar el audio.', 'error');
+          return;
+        }
+        showVoiceFeedback(`Nota de voz guardada (${data.source_id} · ${data.ocr_mode})`, 'success');
+        document.getElementById('ocr-output').textContent = data.raw_text;
+        await refreshSources();
+        await processClinicalSource(data, showVoiceFeedback);
+      } catch (_) {
+        showVoiceFeedback('Error de conexión con el backend local.', 'error');
+      }
+    }
+
+    async function toggleRecording() {
+      const btn = document.getElementById('record-btn');
+      if (mediaRecorder && mediaRecorder.state === 'recording') {
+        mediaRecorder.stop();
+        btn.textContent = 'Grabar nota de voz';
+        return;
+      }
+      if (!navigator.mediaDevices || !navigator.mediaDevices.getUserMedia) {
+        showVoiceFeedback('Tu navegador no permite grabar audio aquí; puedes subir un archivo de audio.', 'error');
+        return;
+      }
+      try {
+        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+        audioChunks = [];
+        mediaRecorder = new MediaRecorder(stream);
+        mediaRecorder.ondataavailable = (e) => { if (e.data.size > 0) audioChunks.push(e.data); };
+        mediaRecorder.onstop = async () => {
+          stream.getTracks().forEach(t => t.stop());
+          const blob = new Blob(audioChunks, { type: 'audio/webm' });
+          await uploadAudioBlob(blob, 'nota_voz.webm');
+        };
+        mediaRecorder.start();
+        btn.textContent = 'Detener y enviar';
+        showVoiceFeedback('Grabando nota de voz...', 'success');
+      } catch (_) {
+        showVoiceFeedback('No se pudo acceder al micrófono.', 'error');
+      }
+    }
+
+    document.getElementById('audio-input').addEventListener('change', async (e) => {
+      const file = e.target.files[0];
+      if (file) await uploadAudioBlob(file, file.name);
+    });
+
     checkHealth();
+    refreshSources();
   </script>
 </body>
 </html>
